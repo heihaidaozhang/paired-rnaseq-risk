@@ -1,0 +1,35 @@
+# Additional file 2. Numerical results
+
+Each CSV uses a header row. Decimal points are literal. Empty numerical cells denote unavailable quantities. No interval is asserted to have guaranteed coverage. Study numbers omit the GSE prefix. The order used in the paper is 154200 (skin), 190923 (ECHO), 201284 (prostate) and 96783 (URECA). ECHO always refers to a fallback of 100 rows. The main ECHO outcome is undefined. edgeR and voom designate two definitions of the replication endpoint on the same participants. Judgements about superiority should retain the original study roles.
+
+## From study design to figures
+
+- Table 1 uses the counts in the two specifications, patients48.csv and scores48.csv. Add 12 to n for the number of enrolled pairs used. J is the number of partitions and m the number of complete blocks per partition. The remainder after division of n by 12 is the number unused.
+- Table 2 combines feature_variation.csv and validation_qc.csv. The first figure displays paired block summaries stored in Additional file 3, in the cache files named blocks followed by the series number. meanP and meanY denote their averages. The labels are within-block outcomes. Predictions are evaluated on other blocks.
+- Table 3 uses 1,000 times mse in scores48.csv. Figure 2 uses 1,000 times estimate and the half-width 1,960 times se or jackSE in effects48.csv, method signed.
+- Figure 3 uses the methods k2 through k followed by m minus two in effects48.csv. Half-subtraction gain equals full gain minus signedAdvantage against half in boundary48.csv. Values are multiplied by 1,000.
+- Figure 4 uses 100 times invalid and coverage in coverage48.csv. Each point is a scenario, with equal weights for the means.
+
+## Study results
+
+1. scores48.csv. Each row gives a two-block estimator averaged over all evaluation pairs and partitions. raw is the unadjusted estimate, signed subtracts the variance of Y, half subtracts half that amount, plus truncates signed at zero, zero always estimates zero risk, and varP estimates pilot variance alone. discoveries counts eligible rows before fallback. pilot and rate are the means of P and Y, sdY is their pooled outcome standard deviation with divisor Jm. meanH and negH summarize the reference. estimate and negative give the estimator mean and negative fraction. mse is squared disagreement with H averaged over assignments. gain is raw disagreement minus the alternative. percent divides gain by raw disagreement and multiplies by 100. win and lose exclude ties from the counts while retaining them in the denominator. medAE and q95AE are absolute discrepancy quantiles. first, firstH and firstGain refer to the first pair in the first partition.
+2. effects48.csv. Methods signed, plus, half and zero use raw as baseline. vsZero uses zero as baseline for signed. risk and noise are level estimates of R and v. The k rows give gains over raw. varTotal is the disjoint-product estimate. varPatient subtracts varMC from varTotal. se and MCse are the corresponding total and randomization standard errors. low and high are descriptive normal ranges. jackSE, jackLow and jackHigh use whole-block deletion within each partition. first is the first partition estimate. firstMin and firstMax use its single-block deletions.
+3. patients48.csv. n excludes discovery. naive is the unadjusted participant deletion term, noise the finite-randomization subtraction and corrected their difference before truncation. variance adds the Monte Carlo component to the nonnegative part. se, low and high use this working estimate. maximumShift, minDeleted and maxDeleted summarize deletion influence across participant positions. gain also denotes a level for risk and noise.
+4. boundary48.csv. At each k, signedAdvantage is comparator disagreement minus signed disagreement. SE, MCse and blockSE give disjoint-product, randomization-only and block deletion standard errors.
+5. adaptive48.csv. The weight is the average coefficient of the variance subtraction, ranging from zero (raw) to one (full). Four training blocks are used for learn4. Each comparison uses the same sampled role assignments. mse, pct and gain use this subset only. MCse concerns the randomizations.
+6. feature_variation.csv. rows is the list size actually used. blocks counts assignments across partitions and empty counts zero same-direction matches. total, diagonal and offDiagonal average within-partition variances and their components. offDiagonalShare divides offDiagonal by total. positiveOffDiagonalDraws counts partitions with positive off-diagonal term and draws is J.
+7. validation_qc.csv. block indexes the assignment in partition order. discoveryTested and discoveryBH count tested and significant discovery rows before removing controls. listRows counts rows after masking and fallback. tested and BH count rows tested and significant in the validation fit. same and opposite count significant list rows in the two relative directions.
+8. absolute_loss.csv. disagreement is the observed squared difference from H. referenceVariance is the estimated common noise term, estimatedMSE subtracts it, and gain compares the estimator to raw. Different numerical estimators can yield negative values even for a nonnegative population quantity.
+9. partition_gain.csv. gain uses one partition and omitPartition uses all other partitions. These are influence summaries of overlapping sets of participants.
+
+## Simulation and verification
+
+10. coverage48.csv. n, blocks and partitions specify the archive. prevalence and model define the synthetic law. align and reverse are opposite pilot rules. high and zero denote constant forecasts of 0.95 and 0.35. truth, estimate and empiricalSD summarize the true and empirical two-block gains across runs. meanVariance is the mean working variance including signed values. invalid is the fraction no larger than 1e-16. coverage counts unavailable results as failures and conditionalCoverage excludes them. pos and neg are the fractions of all runs with usable ranges wholly above or below zero.
+11. refit48.csv. An independent design-matrix implementation repeats four selected fits per study. endpoint 1 is edgeR and 2 is voom. Fit 1 uses discovery, 2 adds the first pilot and the remaining indices use validation. mismatch counts row-level differences in signed significance calls.
+12. exact48.csv. Eight finite laws. variance, linear and second correspond to v, L and C. MSEraw, MSEsigned and MSEplus use true risk. exact is the rational gain.
+13. switch48.csv. Ordered-pair enumeration for the single and double reversal examples, with MSEs and the exact gain as a fraction.
+14. exact_check.csv. Separate rational enumeration for eight three-category specifications, including zero probability categories. againstZero is MSE of zero minus signed MSE. See verify_math.py for explicit law order and Additional file 1 for tests of deletion and the rare state.
+
+
+
+See extension/dictionary.md for the additional analyses and their CSV files. The figure numbering in the first analysis is shifted up by one in the revised manuscript.

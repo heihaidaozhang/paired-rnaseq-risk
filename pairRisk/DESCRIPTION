@@ -1,0 +1,13 @@
+Package: pairRisk
+Type: Package
+Title: Evaluate Replication Forecasts on Disjoint Participant Blocks
+Version: 0.2.0
+Author: Paired RNA-seq risk contributors
+Maintainer: Project Maintainers <364833631+heihaidaozhang@users.noreply.github.com>
+Description: Computes crossed squared losses, sample variance corrections,
+    overlap coefficients and held-out gains. Supports an end-to-end paired
+    count example with matched specimens and explicit block membership.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: utils, stats
+Suggests: edgeR (>= 4.4.1)

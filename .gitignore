@@ -1,0 +1,16 @@
+__pycache__/
+.Rhistory
+.venv/
+lib/
+fit/
+geo/
+ext/
+logs/
+results/
+figures/
+replay/
+demo_pairs.csv
+demo_layout.csv
+exclude*.txt
+raw_cache_backup/
+replay*/

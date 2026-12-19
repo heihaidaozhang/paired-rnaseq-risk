@@ -1,0 +1,2 @@
+export(pair_risk)
+export(paired_counts)
