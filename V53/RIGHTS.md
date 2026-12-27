@@ -1,0 +1,5 @@
+# Rights and attribution
+
+The project rights holders dedicate their rights in the twelve project-created aggregate CSV result tables in expected/ to the public domain under the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en). This applies only to rights they hold. Please acknowledge the investigators and data repositories.
+
+Original analysis code in this distribution is available under the MIT license (LICENSE). Neither designation applies to original study records, count matrices, third-party software, other archives, manuscript text, artwork or contact information. Existing upstream terms and attribution requirements remain in effect. The release contains no participant records. The full run retrieves public records from GEO and stores them locally. Do not redistribute the inputs/ or base52/ directory as part of this CC0 dedication.

@@ -1,5 +1,13 @@
 # Paired RNA-seq risk
 
+## V53 · Calibration across skin diseases
+
+[Download the analysis package](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v53.0.0/V53-downloads/Paired_RNAseq_V53.zip) · [Instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/README.md) · [12 result tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v53.0.0/V53/expected/) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/RIGHTS.md)
+
+The extension compares calibration rules with equal access to development and pilot data. More flexible calibration helped in psoriasis and worsened errors in the two dermatitis trials. The archive separates this retrospective finding from the original primary tests. It includes a matched comparison, paired expression contrasts and decision bounds. After extraction run `python -m pip install -r requirements.txt` followed by `python run.py full`. The run retrieves the checked V52 archive and four public GEO inputs. The original V53 aggregate tables are dedicated under CC0 1.0 to the extent of the team's rights. Original code is MIT licensed.
+
+## Earlier evaluation
+
 **V52 · External validation of replication forecasts in paired transcriptome studies**
 
 This repository provides analysis code, aggregate results and derived inputs for a retrospective evaluation of frozen replication forecasts. Two questions guide the analysis. How should a laboratory estimate forecast error with a fixed number of participants? How accurately do probabilities from a previous study describe replication in a new population?

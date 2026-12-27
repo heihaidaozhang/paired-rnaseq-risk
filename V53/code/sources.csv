@@ -1,0 +1,5 @@
+file,url,sha256,bytes
+I306437.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306437&targ=gsm&form=text&view=full,564d577efda94746ee9185564a3f864edfd756721f8d51823a8da6df4fc0f38f,250004
+GSE306437_raw_counts.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306437/suppl/GSE306437_raw_counts.csv.gz,3061510ea4532d9f9065eb63f55a3d2159c590620f28eb368bec6811a245a90f,4479382
+I121212.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121212&targ=gsm&form=text&view=full,05d631e346f7b1414ea042631e1ad54aeae66152cc600a7d2c5148f91239ebe2,328353
+C121212.gz,https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE121212&format=file&file=GSE121212_raw_counts_GRCh38.p13_NCBI.tsv.gz&type=rnaseq_counts,43b1a7391601502242445c4e616342f17a5bf40f97cf78b4c82095ca41fbfe28,5776057
