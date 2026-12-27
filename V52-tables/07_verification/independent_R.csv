@@ -1,0 +1,98 @@
+group,stat,rows,max_error
+main177040,10 rules and 5 contrasts,72,4.85722573273506e-17
+redraw177040,10 rules and 5 contrasts,23,1.56125112837913e-17
+influ177040,10 rules and 5 contrasts,96,2.42861286636753e-17
+finite177040,10 rules and 5 contrasts,32,1.90819582357449e-17
+precise177040,10 rules and 5 contrasts,128,2.42861286636753e-17
+main137143,10 rules and 5 contrasts,72,2.29850860566927e-17
+redraw137143,10 rules and 5 contrasts,24,1.17093834628434e-17
+influ137143,10 rules and 5 contrasts,96,1.04083408558608e-17
+finite137143,10 rules and 5 contrasts,32,1.17093834628434e-17
+precise137143,10 rules and 5 contrasts,128,1.73472347597681e-17
+main193677,10 rules and 5 contrasts,24,3.46944695195361e-17
+redraw193677,10 rules and 5 contrasts,24,1.12757025938492e-17
+influ193677,empty list,0,0
+main141221,10 rules and 5 contrasts,72,1.07986536379556e-16
+redraw141221,10 rules and 5 contrasts,22,2.22044604925031e-16
+influ141221,10 rules and 5 contrasts,96,1.28369537222284e-16
+finite141221,10 rules and 5 contrasts,32,6.24500451351651e-17
+precise141221,10 rules and 5 contrasts,128,7.97972798949331e-17
+main116006,empty list,0,0
+redraw116006,10 rules and 5 contrasts,2,8.32667268468867e-17
+influ116006,empty list,0,0
+244679,forecast draws,24,3.19189119579733e-16
+244679,forecast panels,48,7.7715611723761e-16
+244679,risk draws,24,9.80118763926896e-17
+283313,forecast draws,24,4.44089209850063e-16
+283313,forecast panels,24,4.44089209850063e-16
+306437M,forecast draws,24,3.33066907387547e-16
+306437M,forecast panels,48,6.38378239159465e-16
+306437M,risk draws,24,8.19656842399041e-17
+306437P,forecast draws,24,3.33066907387547e-16
+306437P,forecast panels,24,3.33066907387547e-16
+306437A,forecast draws,24,6.10622663543836e-16
+306437A,forecast panels,24,6.10622663543836e-16
+137430,forecast draws,24,5.73326108810335e-16
+137430,forecast panels,72,7.7715611723761e-16
+137430,risk draws,24,2.77555756156289e-16
+141571,forecast draws,24,7.49400541621981e-16
+141571,forecast panels,48,7.7715611723761e-16
+141571,risk draws,24,4.44089209850063e-16
+65832,forecast draws,24,6.10622663543836e-16
+65832,forecast panels,24,6.10622663543836e-16
+177040,"forecast Brier, rate, rank by partition and rule",16,2.22044604925031e-16
+137143,"forecast Brier, rate, rank by partition and rule",16,4.71150896075301e-15
+141221,"forecast Brier, rate, rank by partition and rule",16,2.22044604925031e-16
+all,external denominators,5,0
+all,numerical and external decisions,4,0
+all,fixed-count Brier bounds,624,6.45317133063372e-16
+main177040,conditional MSE and MC jackknife,8,2.08166817117217e-17
+finite177040,conditional MSE and MC jackknife,32,1.38777878078145e-17
+main137143,conditional MSE and MC jackknife,8,3.12250225675825e-17
+finite137143,conditional MSE and MC jackknife,32,6.07153216591882e-18
+main141221,conditional MSE and MC jackknife,8,3.42607886505419e-17
+finite141221,conditional MSE and MC jackknife,32,4.04407410337093e-17
+main177040,conditional comparison and reference decomposition,8,3.12250225675825e-17
+finite177040,conditional comparison and reference decomposition,32,1.38777878078145e-17
+precise177040,conditional comparison and reference decomposition,128,1.86482773667507e-17
+main137143,conditional comparison and reference decomposition,8,3.1712913545201e-17
+finite137143,conditional comparison and reference decomposition,32,7.80625564189563e-18
+precise137143,conditional comparison and reference decomposition,128,8.67361737988404e-18
+main141221,conditional comparison and reference decomposition,8,5.20417042793042e-17
+finite141221,conditional comparison and reference decomposition,32,4.03323208164608e-17
+precise141221,conditional comparison and reference decomposition,128,1.38777878078145e-16
+244679,missing-entry rate bounds,24,0
+244679,"pilot ranking, shortlist and Brier",72,4.2632564145606e-14
+244679,empirical frequency and ensemble,48,1.43496325932801e-14
+283313,missing-entry rate bounds,24,0
+283313,"pilot ranking, shortlist and Brier",72,1.4210854715202e-14
+283313,empirical frequency and ensemble,48,1.51545442861334e-14
+306437M,missing-entry rate bounds,24,0
+306437M,"pilot ranking, shortlist and Brier",72,4.2632564145606e-14
+306437M,empirical frequency and ensemble,48,1.3988810110277e-14
+306437P,missing-entry rate bounds,24,0
+306437P,"pilot ranking, shortlist and Brier",72,2.8421709430404e-14
+306437P,empirical frequency and ensemble,48,1.54321000422897e-14
+306437A,missing-entry rate bounds,24,0
+306437A,"pilot ranking, shortlist and Brier",72,1.4210854715202e-14
+306437A,empirical frequency and ensemble,48,1.75692793646931e-14
+137430,missing-entry rate bounds,24,1.11022302462516e-16
+137430,"pilot ranking, shortlist and Brier",72,1.4210854715202e-14
+137430,empirical frequency and ensemble,48,1.35447209004269e-14
+141571,missing-entry rate bounds,24,5.55111512312578e-17
+141571,"pilot ranking, shortlist and Brier",72,2.03947969623641e-13
+141571,empirical frequency and ensemble,48,2.21156426505331e-13
+65832,missing-entry rate bounds,24,0
+65832,"pilot ranking, shortlist and Brier",72,1.4210854715202e-14
+65832,empirical frequency and ensemble,48,1.55431223447522e-14
+244679,complete one-exchange assignments,145,3.21964677141295e-15
+244679,assignment distribution and score summaries,512,3.44169137633799e-15
+283313,complete one-exchange assignments,73,8.43769498715119e-15
+283313,assignment distribution and score summaries,18564,8.60422844084496e-15
+283313,one-exchange graph,668304,2.28983498828939e-16
+306437M,complete one-exchange assignments,361,8.1601392309949e-15
+306437P,complete one-exchange assignments,97,1.0991207943789e-14
+306437A,complete one-exchange assignments,13,1.77635683940025e-15
+137430,complete one-exchange assignments,505,1.33226762955019e-15
+141571,complete one-exchange assignments,361,8.88178419700125e-16
+65832,complete one-exchange assignments,85,1.22124532708767e-15

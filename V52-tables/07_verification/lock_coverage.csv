@@ -1,0 +1,16 @@
+record,entries,direct,reconstructed,inputDigestOnly,localRecordOnly
+V51,88,10,0,0,78
+Protocol,10,3,0,0,7
+Source,5,4,1,0,0
+Analysis,122,63,7,29,23
+Secondary,3,3,0,0,0
+Extension,16,11,1,4,0
+CaseMix,6,6,0,0,0
+Finite,7,7,0,0,0
+Atopic,41,24,3,12,2
+AdditionalChecks,2,2,0,0,0
+Boundary,3,3,0,0,0
+Swaps,17,17,0,0,0
+PilotCheck,4,4,0,0,0
+PanelAudit,15,15,0,0,0
+Precision,20,20,0,0,0

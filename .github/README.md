@@ -1,0 +1,45 @@
+# Paired RNA-seq risk
+
+**V52 · External validation of replication forecasts in paired transcriptome studies**
+
+This repository provides analysis code, aggregate results and derived inputs for a retrospective evaluation of frozen replication forecasts. Two questions guide the analysis. How should a laboratory estimate forecast error with a fixed number of participants? How accurately do probabilities from a previous study describe replication in a new population?
+
+## Download a verified package
+
+| Package | Use | Requirements |
+|---|---|---|
+| [Quick check](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v52.0.0/V52-downloads/V52_quick_check.zip) | Recalculate the primary decisions, cohort counts and attainable Brier gains | Python 3.11 standard library |
+| [Results and dictionary](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v52.0.0/V52-downloads/V52_result_tables.zip) | Inspect 71 tables with 921 field definitions | UTF-8 CSV reader |
+| [Complete workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v52.0.0/V52-downloads/Paired_RNAseq_V52.zip) | Reproduce the analyses and figures or start from public counts | Python 3.11, R 4.5.1 and the listed dependencies |
+
+[Archive checksums](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52-downloads/SHA256SUMS.txt) · [Source and instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v52.0.0/V52) · [Table index](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52-tables/table_index.csv) · [Study records](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/payload/study_selection.csv)
+
+Unzip the quick check into an empty directory. From that directory run
+
+```sh
+python verify_v51.py
+python audit_cohorts.py
+python audit_primary.py
+python count_bounds.py --series 141571 --counts 36 248
+python test_count_bounds.py --archive
+```
+
+For a full run, extract the complete workflow separately or work inside a fresh copy of the V52 directory. Follow the [runbook](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/RUNBOOK.md). The expected numerical outputs are provided under `V52/expected`. Recalculation creates `results`. Use a short path on Windows and preserve file bytes.
+
+## Reading the results
+
+Ten external studies provided 1,248 eligible pairs. First assignments used 660. The five large studies evaluated the risk procedure. Two psoriasis studies tested direct forecast transfer. The remaining three studies contributed exploratory or follow-up evidence.
+
+- Direct correction had lower squared disagreement with the held-out reference in all three large studies with discoveries. Two lists were empty. The prespecified five-study criterion failed.
+- Both first psoriasis transfers improved Brier scores relative to constants at their own forecast means. Both underestimated replication and lost to a constant using additional historical outcomes.
+- An additional atopic dermatitis series shared a population with earlier work. It contributes sensitivity results only. The planned three-study follow-up remains incomplete.
+
+[Decision table](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/expected/decisions.csv) · [Local analysis plan](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/plan/Protocol.md) · [Analysis changes and limitations](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/plan/Deviations.md)
+
+The time records document the order of work within the project. This public snapshot was prepared after analysis. Repeated assignments reuse participants. Public records cannot establish complete individual-level disjointness across studies.
+
+## Reuse and version history
+
+The [data notice](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/DATA_NOTICE.md) describes the source studies, derived inputs and limits on reuse. The [MIT license](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v52.0.0/V52/LICENSE) applies only to original project code. Please cite the original data providers. Source expression matrices, participant keys, manuscript text and correspondence are excluded.
+
+The V52 snapshot preserves the verified review archive, including its internal version string `52-review`. For the original software and its documentation, see the [V51 release](https://github.com/heihaidaozhang/paired-rnaseq-risk/releases/tag/v51.0.0) and [V51 instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v51.0.0/README.md). The original V51 files remain at repository root.

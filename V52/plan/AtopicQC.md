@@ -1,0 +1,5 @@
+# Additional eligibility check before the follow-up fits
+
+The first pre-fit consistency check stopped on GSE65832. One of 20 otherwise complete pairs has both lesion labels discordant between the LS/NL title and the tissue and source metadata. The paired age and sex agree, which does not resolve the direction. We exclude the entire discordant pair before analysis, without inferring the roles from expression or choosing one annotation as correct. Retain 19 pairs. The discovery, thresholds, hypothesis, planned study denominator and calculations remain unchanged. No additional study is substituted. No response or validation statistic from any of the three archives had been calculated before this clarification.
+
+GSE137430 has one missing count column among 165 public records. It does not remove an eligible matched baseline pair. GSE141571 has all count columns. Three eligible studies enter with 38, 33 and 19 pairs, providing three, two and one disjoint 12-pair panels in the first draw. All three use the same 4,504 uniquely matched source rows if the GeneID map check passes.

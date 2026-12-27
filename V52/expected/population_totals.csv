@@ -1,0 +1,6 @@
+role,scheduledStudies,externalStudies,scheduledPairs,externalPairs,firstExternal,mainExternal,plannedSensitivityExternal
+external,5,5,1102,1102,540,1041,1101
+transport,2,2,42,42,36,42,42
+added,1,1,33,33,24,33,33
+followup,3,2,90,71,60,71,71
+all,11,10,1267,1248,660,1187,1247

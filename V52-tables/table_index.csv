@@ -1,0 +1,72 @@
+section,table,records,fields,unit,manuscript
+01_design,decisions.csv,4,9,Outcome of each study-level decision rule,Main comparisons and later atopic follow-up
+01_design,population_review.csv,12,9,One cohort with cross-study evidence and scope of external credit,Table 1 and Note 1
+01_design,lineage_catalogue.csv,321,8,One previous GEO record in the expanded study-level provenance screen,Note 1
+01_design,public_records.csv,332,10,One public series record in the historical and target cross-check,Note 1
+01_design,population_totals.csv,5,8,One evidence tier or all scheduled target series combined,Table 1 and Note 1
+01_design,study_selection.csv,12,14,One GEO record with overlap checks and identifiers,Table 1 and Note 1
+01_design,participation.csv,11,15,One scheduled study with participant coverage,Notes 1 and 3
+01_design,development_provenance.csv,15,4,One historical coefficient development study,Note 2
+01_design,development_sources.csv,19,6,Archived public source file in an earlier development study,Note 2
+01_design,development_matrices.csv,15,5,Historical input dimensions and independent matrix fingerprints,Note 2
+01_design,development_splits.csv,360,4,Historical discovery split including ineligible lists,Note 2
+01_design,development_index.csv,348,9,Eligible historical split with sampled scores in the workflow archive,Note 2
+01_design,lock_index.csv,15,4,One locally sealed decision record,Table S2
+01_design,queries.csv,4,4,One purposive GEO search and result count,Note 1
+01_design,screening_log.csv,1458,10,One indexed series with screen membership and disposition,Note 1
+02_fixed_procedure,primary.csv,5,29,One study at both primary thresholds,Table 2 and Figure 2
+02_fixed_procedure,thresholds.csv,45,16,One study and discovery–validation threshold combination,Note 3
+02_fixed_procedure,threshold_summary.csv,9,6,Five-study counts per threshold pair,Note 3
+02_fixed_procedure,forecast_summary.csv,6,14,One local forecast rule per evaluable study,Table S5
+02_fixed_procedure,redraw_summary.csv,5,15,Full redraws of discovery and evaluation participants,Table S6
+02_fixed_procedure,influ_summary.csv,5,16,Designated-spare exchanges conditional on a fixed list,Table S6a
+02_fixed_procedure,leave_one_study.csv,5,6,One study removed at a time,Note 3
+03_conditional_error,archive_estimates.csv,60,18,One study and estimator in the 8 or 32 assignment set,Note 4
+03_conditional_error,precision.csv,90,31,One study and estimator in each of the three separate assignment sets,Note 4
+03_conditional_error,precision_flips.csv,30,6,Direction changes with reference and repeatability,Note 4
+03_conditional_error,rational.csv,9,14,Full rational enumeration for eight slots,Table S7
+04_direct_transfer,transfer_summary.csv,8,36,First-assignment metrics plus ranges across 24 assignments,Table 3 and Figure 3
+04_direct_transfer,transfer_support.csv,8,20,First-assignment Brier identity and missing-label bounds,Note 5
+04_direct_transfer,rate_bounds.csv,8,17,Missing-label bounds for the mean on all 5141 entries,Table S10
+04_direct_transfer,transfer_bins.csv,80,8,One occupied probability bin per target view in the first assignment,Figure S2
+04_direct_transfer,comparator_first.csv,16,28,First results for target-specific or common support,Table S11
+04_direct_transfer,shortlist_summary.csv,24,25,One source ranking per target view,Table S12 and Figure S3
+04_direct_transfer,shortlist_draws.csv,576,20,Ranker and target assignment within a view,Table S12 and Figure S3
+04_direct_transfer,yield_panels.csv,624,12,Feasible score range at a fixed number of observed events by panel and reference,Figure 5 and Note 5
+04_direct_transfer,yield_summary.csv,16,17,One skin target view and one reference in the fixed-count diagnostic,Table S12a
+04_direct_transfer,transport_panels.csv,72,21,All complete panels in the two primary transfer studies,Note 5
+04_direct_transfer,mixed_panels.csv,96,20,Both diagnoses and component views in the mixed study,Note 5
+04_direct_transfer,ad_panels.csv,144,19,All complete panels in the three follow-up studies,Note 5
+05_sensitivity,mix_draws.csv,325,18,One batch-matched panel or one leave-one-out atopic panel,Figure 4
+05_sensitivity,mix_paths.csv,24,4,One restricted path of 12 replacements,Note 5
+05_sensitivity,swap_summary.csv,19,46,Single-pair exchanges within each transfer view by type,Table S13
+05_sensitivity,pool_decisions.csv,2,21,All enumerated or sampled psoriasis assignments,Table S14
+05_sensitivity,pool_scores.csv,22,9,One summary distribution per metric in each psoriasis study,Note 5
+05_sensitivity,pool_graph.csv,1,15,One-person changes across the entire set of 12 out of 18,Note 5
+05_sensitivity,pool_centiles.csv,1414,4,Percentiles of the assignment distributions,Figure S4
+06_references,external_reference.csv,4,17,Internal and external risk comparisons on each support with multiple panels,Table S15 and Figure S1
+06_references,rate_curves.csv,18,22,Loss gap as a polynomial in the target replication fraction,Table S16 and Figure S1
+06_references,skin_event_summary.csv,8,27,First assignment and extremes across individual target panels,Table S17 and Figure 4
+06_references,boundary_summary.csv,9,16,Symmetric and path-specific contributions to the rate change,Tables S18 and S19
+07_verification,quick_audit.csv,11,4,Python standard-library check of the first-assignment and primary results,Note 8
+07_verification,matrix_comparison.csv,12,7,Second reconstruction of the paired count matrix,Note 8
+07_verification,design_audit.csv,12,7,Feature and index-based assignment checks by study,Note 8
+07_verification,sentinel_both.csv,56,14,Nominal or reordered parametrization for a study and fit,Note 8
+07_verification,independent_R.csv,97,4,Independent implementation of scores and comparisons,Note 8
+07_verification,build_all.csv,37,5,Comparison between two complete count-level runs for each study and stage,Note 8
+07_verification,build_inputs.csv,48,6,Scoring inputs regenerated by the second count-level run,Note 8
+07_verification,count_tables.csv,86,4,Numerical comparison with the second count run,Note 8
+07_verification,replay_tables.csv,86,4,Numerical comparison with the extracted offline package,Note 8
+07_verification,public_release.csv,1,11,Published V51 code and dated release record,Notes 1 and 8
+07_verification,tag_provenance.csv,8,4,Historical tag and submission file comparison for frozen code,Note 8
+07_verification,lock_coverage.csv,15,6,Portion of each historical record available in a fresh offline extraction,Notes 1 and 8
+07_verification,development_certificate.csv,1,22,Fixed-coefficient bound for the reconstructed empirical objective,Note 2
+07_verification,development_numerical.csv,1,14,Direct base-R check of the historical objective,Note 2
+07_verification,platform_scores.csv,14,14,Source or target comparison across operating environments,Note 8
+07_verification,platform_fits.csv,12,4,Windows and Linux sensitivity check for a study and stage,Note 8
+07_verification,development_transfer.csv,2,12,Effect of same-objective numerical optimization on primary margins,Note 2
+07_verification,archive_downloads.csv,19,6,Availability of the 19 separate historical coefficient audit files,Notes 2 and 8
+07_verification,platform_native.csv,18,16,All native gene rows by study and assay on Windows and Linux,Note 8
+01_design,annotation_versions.csv,24,13,Identifier checks by study and NCBI table version,Notes 2 and 8
+07_verification,earlier_counts.csv,15,4,Comparison between two historical count runs by study,Notes 2 and 8
+07_verification,development_decimal.csv,1,8,High-precision direct comparison of historical primal and dual objective values,Note 2

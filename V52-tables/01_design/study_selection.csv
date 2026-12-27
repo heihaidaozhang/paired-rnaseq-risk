@@ -1,0 +1,13 @@
+series,role,project,pairs,matrixRows,records,bioSamples,experiments,commonPublicIDsWithPast,commonPublicIDsWithinStudySet,exactDuplicatedColumnsWithinStudySet,earlierCatalogueOnly,primaryPublications,url
+GSE154200,historical source,PRJNA645411,186,28515,376,376,376,NA,0,0,NA,38892346|37119871,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154200
+GSE177040,fixed procedure,PRJNA736947,205,58233,1630,1630,1630,0,0,0,0,35205926|37277347,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE177040
+GSE137143,fixed procedure,PRJNA564629,134,39376,427,427,427,0,0,0,0,33374005,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137143
+GSE193677,fixed procedure,PRJNA797175,457,39376,2490,2489,2489,0,0,0,0,36109152,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193677
+GSE141221,fixed procedure,PRJNA592713,171,32041,1196,1196,1196,0,0,0,1,34415992,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141221
+GSE116006,fixed procedure,PRJNA476781,135,39376,468,468,468,0,0,0,1,30340504,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116006
+GSE244679,fixed forecast,PRJNA1024385,24,63568,48,48,48,0,0,0,0,39233195,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244679
+GSE283313,fixed forecast,PRJNA1193084,18,62750,87,87,87,0,0,0,0,40403838,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283313
+GSE306437,subsequent mixed,PRJNA1310632,33,28395,118,118,118,0,0,0,0,42079581,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306437
+GSE137430,follow-up,PRJNA565422,38,39376,165,165,165,0,0,0,0,32428528,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137430
+GSE141571,follow-up,PRJNA593988,33,39376,113,113,113,0,0,0,0,32428543,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141571
+GSE65832,follow-up,PRJNA275149,19,39376,40,40,40,0,0,0,0,25840722,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65832

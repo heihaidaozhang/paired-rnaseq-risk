@@ -1,0 +1,5 @@
+question,total,evaluable,favorable,numericalPass,eligibleExternal,externalFavorable,met,test
+large_archive,5,3,3,False,5,3,False,all 5 nonempty with positive split minus direct loss
+transport,2,2,2,True,2,2,True,both first assignments favor gene forecasts over own means
+followup_atopic,3,3,3,True,2,2,False,all 3 first assignments overpredict the replication fraction
+followup_by_depositor,2,2,2,True,1,1,False,all studies in both depositor groups overpredict

@@ -1,0 +1,2 @@
+recoveredOccurrences,weightedRate,weightedForecast,gradIntercept,gradSlope,gradientNorm,lossValue,feasibleDual,directGap,divergenceGap,roundingAllowance,computedGradientMetric,computedDesignMetric,computedProbabilityLimit
+550561,0.490976807854628,0.49097680770533,-1.49297870873327e-10,1.12504158181377e-09,1.13490458412033e-09,0.441086798825794,0.441086798825793,1.38777878078145e-15,1.45299251036172e-15,5e-14,2.54881092785127e-09,23.5095840272712,2.99607423389733e-08

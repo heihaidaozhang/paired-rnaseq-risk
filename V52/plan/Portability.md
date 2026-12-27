@@ -1,0 +1,14 @@
+# Additional platform check after scoring
+
+This is technical quality assurance defined on 27 December 2026 after evaluating the main results in Windows. It has no role in the primary comparisons, eligibility decisions, or the 15 earlier records. All count and model choices remain unchanged. The two full Windows executions have priority. The same computer has a Linux user space in the Windows Subsystem for Linux. A change of platform checks reproducibility, never independence of participants, studies or analysts.
+
+Use the same 36 public files verified by SHA-256 and reconstruct the same 12 matrices. In a fresh extraction, after preparation has set aside the earlier target replay files, run all 29 historical assays, all 645 fixed-discovery assays and all 312 original skin assignments including subsequent and sensitivity panels. Record any unavailable stages and any divergence. This 986-assay subset covers the two primary questions. It deliberately omits new discoveries, individual exchanges, composition paths and the larger conditional sampling and precision audits. Do not add these 986 fits to the number of primary fits or the number of participants.
+
+The comparisons distinguish four levels.
+
+* Input matrices must have the recorded byte digests. Record the number of complete fits by study and stage. A separate hash match for each binary floating-point fit is a descriptive platform diagnostic.
+* For GSE154200 compare the recovered list and directions, mapped validation labels and recalculated probabilities. Report the largest absolute probability difference. Keep the supplied historical probabilities, labels and signs fixed as in the transfer question. Never use target information to adjust the probabilities. Run all primary transfer assessments and compare their event calls for every assignment.
+* Within the five large studies, compare the discovery counts and the same-direction binary validation arrays at the primary thresholds. For each eligible list compare the forecast probabilities, study gap and numerical decision using the same tolerance of 1e-14. Keep empty lists in the count.
+* Report the raw maximum absolute discrepancies and number of primary direction mismatches. The original 5e-12 comparison level for derived scores and the 5e-11 source reconstruction tolerance are retained as flags. Report divergences even if they do not affect the main conclusions. Inspect the other numerical quantities as a secondary check. Do not round or adjust to force agreement.
+
+The optional platform_core.py script is separate from the analysis pipeline. For the entire offline route, including the two larger diagnostic calculations, independently run the extracted bundle from the stored fit summaries. The full second Windows count analysis, the Linux subset and a Linux offline run address different reproducibility questions.

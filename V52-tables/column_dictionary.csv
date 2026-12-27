@@ -1,0 +1,922 @@
+table,field,definition
+decisions.csv,question,Name of the study-level decision.
+decisions.csv,total,Full number of prespecified studies or depositor groups for this question.
+decisions.csv,evaluable,Number passing the evaluability condition before the directional comparison.
+decisions.csv,favorable,Number meeting the directional condition.
+decisions.csv,numericalPass,"Numerical outcome of the original comparisons, before the cross-platform overlap was identified."
+decisions.csv,eligibleExternal,Number of scheduled units without an identified population overlap. A group must meet this requirement for every member.
+decisions.csv,externalFavorable,Number of eligible external units also meeting the numerical criterion.
+decisions.csv,met,All planned studies or groups meet the numerical and population criteria. This post-result provenance assessment retains the planned denominator.
+decisions.csv,test,Decision criterion used.
+population_review.csv,series,GEO Series accession.
+population_review.csv,articleIDs,PubMed IDs linked to this series in the GEO record. Multiple IDs are separated by a vertical bar.
+population_review.csv,population,Distinguishing recruitment context or biological sample frame. A depositor is not necessarily a recruiting site.
+population_review.csv,classification,"Historical source, external target without known population reuse, or overlap retained only for sensitivity."
+population_review.csv,registry,Related trial registration number where identified. Blank means no link assigned.
+population_review.csv,registryLink,Public link to the study record. Enrollment in a parent trial differs from the analyzed subset.
+population_review.csv,registryEvidence,Direct means a registry publication link or GEO registration number. Study report denotes linkage via the cited parent report. Design match denotes a candidate link inferred from study characteristics.
+population_review.csv,linkedSeries,Related or potentially confusable GEO series for context. This field alone does not imply shared participants.
+population_review.csv,review,Rationale and limitations of the study-level classification.
+lineage_catalogue.csv,series,GEO Series accession.
+lineage_catalogue.csv,basisForScreening,Why a prior GEO series entered the audit. A bibliographic or metadata hit does not prove use in model fitting.
+lineage_catalogue.csv,inFirstInventory,One if the series was already in the initial inventory of 277 historical series references.
+lineage_catalogue.csv,publicProjects,"BioProject accession numbers in the archived GEO series record, delimited by vertical bars."
+lineage_catalogue.csv,linkedArticles,PubMed identifiers reported by the earlier GEO series.
+lineage_catalogue.csv,registryMentions,"ClinicalTrials.gov identifiers found in the archived title, summary, overall design or relation fields."
+lineage_catalogue.csv,geoSamples,Distinct public GSM identifiers in the archived series record.
+lineage_catalogue.csv,metadataSHA256,SHA-256 digest of the GEO series metadata used in this audit. Public records may subsequently change.
+public_records.csv,series,GEO Series accession.
+public_records.csv,scheduledTarget,"One if this is one of the eleven target series, zero if the record is in the prior inventory including the historical source."
+public_records.csv,shaMatch,One if the series record matches its recorded SHA-256 digest.
+public_records.csv,geoSamples,Distinct public GSM identifiers in the archived series record.
+public_records.csv,listedProjects,Count of distinct BioProject identifiers found in this public series record.
+public_records.csv,sharedGSM,Count of shared public GEO sample identifiers with prior or other scheduled series in this record-level screen.
+public_records.csv,sharedProject,Count of BioProject identifiers shared with prior or other scheduled series in this record-level screen.
+public_records.csv,sharedPMID,Count of series-linked article IDs shared with prior or other scheduled series.
+public_records.csv,sharedTrial,Count of explicitly mentioned NCT trial identifiers shared with prior or other scheduled series. This omits trials without a registry code in the GEO record.
+public_records.csv,linkedSeriesFlag,"One for any cross-reference in either direction between a target and another indexed GEO series in the title, summary, design or relation fields."
+population_totals.csv,role,"Study stratum. External indicates large procedure evaluations, transport indicates primary transfers, added indicates the mixed study, followup indicates the later atopic studies. All excludes the historical source."
+population_totals.csv,scheduledStudies,"Number of separate target series in the analysis schedule, including the subsequent sensitivity-only series."
+population_totals.csv,externalStudies,Number of scheduled series with no known population reuse after the extended review.
+population_totals.csv,scheduledPairs,Eligible pairs before removing the overlapping cohort from the external count.
+population_totals.csv,externalPairs,Eligible pairs in studies with external credit. This is not the number in one comparison.
+population_totals.csv,firstExternal,"Within-study distinct people in the first assignment, then summed over eligible external studies."
+population_totals.csv,mainExternal,Within-study distinct people across eight large-study or 24 transfer assignments in the eligible external series.
+population_totals.csv,plannedSensitivityExternal,Within-study distinct people covered by the assigned panels and initial redraw and replacement checks in eligible external series. Does not include later exploratory analyses.
+study_selection.csv,series,GEO Series accession.
+study_selection.csv,role,Purpose in the study or status in the search log.
+study_selection.csv,project,BioProject accession.
+study_selection.csv,pairs,Number of participants with two eligible libraries.
+study_selection.csv,matrixRows,Genes or feature rows in the deposited matrix.
+study_selection.csv,records,"All public GSM sample records in the study, including unused records."
+study_selection.csv,bioSamples,Number of distinct visible BioSample identifiers.
+study_selection.csv,experiments,Number of distinct visible SRA experiment identifiers.
+study_selection.csv,commonPublicIDsWithPast,Number of public accession identifiers shared with historical inventory. Blank or NA for the historical source.
+study_selection.csv,commonPublicIDsWithinStudySet,Public identifiers shared with another record among the 12 included series.
+study_selection.csv,exactDuplicatedColumnsWithinStudySet,Number of exact native expression column duplicates detected in the analysis set.
+study_selection.csv,earlierCatalogueOnly,One if the record had appeared only in an earlier title or abstract listing.
+study_selection.csv,primaryPublications,"PubMed IDs listed by the original study, separated by a vertical bar."
+study_selection.csv,url,Public record hyperlink.
+participation.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+participation.csv,pairs,Number of participants with two eligible libraries.
+participation.csv,assayRows,Number of genes or feature rows before filtering.
+participation.csv,role,Purpose in the study or status in the search log.
+participation.csv,fixedList,Discovery count at the fixed 0.05 cutoff after exclusions. Blank where no new discovery was made.
+participation.csv,minimumQ,Minimum eligible BH-adjusted discovery value.
+participation.csv,beforeRetirement,Number of discoveries before dropping the reserved marker rows.
+participation.csv,testedDiscovery,Number of genes tested in the discovery assay.
+participation.csv,spare,One when an unused participant is available for the designated exchange.
+participation.csv,firstDistinct,"Distinct participants used in the first assignment, excluding duplicated views."
+participation.csv,mainDistinct,Distinct participants in the eight main fixed-discovery assignments or 24 transfer assignments.
+participation.csv,lockedWithSensitivity,"Distinct participants across the main and specified redraw and replacement sensitivity designs, before later Monte Carlo additions."
+participation.csv,minimumCount,"Smallest full library size, in counts."
+participation.csv,medianCount,"Median full library size, in counts."
+participation.csv,maximumCount,"Largest full library size, in counts."
+development_provenance.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+development_provenance.csv,eligible,Historical splits contributing to model development.
+development_provenance.csv,sampled,Historical training records sampled before fitting the calibration coefficients.
+development_provenance.csv,totalWeight,Total historical calibration weight within this study.
+development_sources.csv,study,Exact TCGA project or GEO series ID of a historical study. No V52 target appears here.
+development_sources.csv,file,Local cache filename for the optional public historical reconstruction.
+development_sources.csv,kind,Earlier expression matrix or sample description file.
+development_sources.csv,url,Public route used to retrieve the historical study input.
+development_sources.csv,bytes,Exact size of the stored file in bytes.
+development_sources.csv,sha256,"SHA-256 of the compressed or plain source file, before reconstruction."
+development_matrices.csv,study,Exact historical project or series code.
+development_matrices.csv,historicalPairs,Number of complete unique primary and comparison tissue pairs in the earlier archive.
+development_matrices.csv,historicalGenes,Count of historical matrix rows after any required gene mapping.
+development_matrices.csv,matrixSHA256,SHA-256 of the column-major little-endian 32-bit integer paired historical matrix.
+development_matrices.csv,assignmentSHA256,"SHA-256 of 48 LF-terminated lines of one-based positions, 24 input sets followed by 24 validation sets."
+development_splits.csv,study,Historical project or series code. Splits may reuse both participants and genes.
+development_splits.csv,split,Within-study draw number from 0 to 23.
+development_splits.csv,genes,Reconstructed number of discoveries using the historical paired log-count test.
+development_splits.csv,included,"One when the historical split was retained at its 200-discovery threshold, zero otherwise."
+development_index.csv,study,Historical project or series code. Each study received total weight 1/15.
+development_index.csv,split,Index from 0 to 23 of an eligible historical split.
+development_index.csv,genes,Discovery count for the full historical list in the recorded split.
+development_index.csv,sampled,"Occurrences sampled without replacement in this split. The cap is 1,600."
+development_index.csv,archivedHits,Recovered integer event count from the recorded full-list rate and size.
+development_index.csv,rebuiltHits,Recomputed count of directional outcomes among all discoveries in this split.
+development_index.csv,sampledHits,Recomputed event total among the selected occurrences in the reconstructed split.
+development_index.csv,first,Zero-based inclusive offset in the two vectors of development_scores.npz in the workflow archive.
+development_index.csv,weight,Fraction of the historical objective assigned to this split. Divide by sampled for the weight of one occurrence.
+lock_index.csv,stage,"Stage of the workflow or named decision record. Main, finite and precise use separate sets of 8, 32 and 128 assignments."
+lock_index.csv,time,Local clock time expressed in UTC with fractional seconds.
+lock_index.csv,files,Number of files referenced by the record.
+lock_index.csv,manifest,SHA-256 digest of the record file.
+queries.csv,search,Identifier of the search.
+queries.csv,query,Search expression sent to NCBI.
+queries.csv,n,Search hits in the recorded snapshot.
+queries.csv,snapshot_GEO_IDs_sha256,Digest of the recorded set of returned accessions as stored at collection.
+screening_log.csv,series,GEO Series accession.
+screening_log.csv,main,Membership in the broad search for large high-throughput human expression studies.
+screening_log.csv,special,"Membership in the targeted skin, adipose and intestinal search."
+screening_log.csv,atopic,Membership in the atopic follow-up search.
+screening_log.csv,ancillary,Membership in the supplementary T-cell search.
+screening_log.csv,earlierReference,Listed in the inventory of earlier project references.
+screening_log.csv,priorListing,Earlier bibliographic listing status in the screening inventory.
+screening_log.csv,sampleMetadataHere,Indicator of a series metadata file in the new screen inventory.
+screening_log.csv,role,Purpose in the study or status in the search log.
+screening_log.csv,note,Reason or limitation recorded during screening.
+primary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+primary.csv,rows,Number of eligible discoveries for this study and discovery cutoff.
+primary.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+primary.csv,eligible,Evaluable assignments. Empty lists are not evaluable and remain in the denominator of the decision.
+primary.csv,wins,Count of strictly positive split-minus-direct disagreement gaps.
+primary.csv,first,"Gap on the first assignment, split minus direct."
+primary.csv,mean,Arithmetic mean of the split-minus-direct disagreement gap among evaluable assignments.
+primary.csv,median,Median gap among evaluable assignments.
+primary.csv,minimum,Smallest gap among evaluable assignments.
+primary.csv,maximum,Largest gap among evaluable assignments.
+primary.csv,q10,Tenth percentile of evaluable gaps.
+primary.csv,q90,Ninetieth percentile of evaluable gaps.
+primary.csv,negative,Count of negative gaps below the negative tolerance.
+primary.csv,ties,Count of comparisons inside the numerical tolerance.
+primary.csv,raw,Mean squared disagreement of uncorrected risk with the disjoint reference.
+primary.csv,signed,Mean squared disagreement after full variance subtraction without truncation.
+primary.csv,positive,Mean squared disagreement after direct subtraction and truncation at zero.
+primary.csv,half,Mean squared disagreement after subtraction of half the estimated variance.
+primary.csv,zero,Mean squared disagreement of the constant zero risk estimate.
+primary.csv,pilotVariance,Mean squared disagreement of the pilot sample variance as a risk estimate.
+primary.csv,weight_split,"Mean squared disagreement of the fitted continuous-weight rule, averaging after squaring."
+primary.csv,weight_averaged,Squared disagreement after averaging continuous-weight estimates over roles.
+primary.csv,sign_split,"Mean squared disagreement of the binary correction rule, averaging after squaring."
+primary.csv,sign_averaged,Squared disagreement after averaging binary correction estimates over roles.
+primary.csv,gainRaw,Raw minus direct mean squared disagreement.
+primary.csv,gainAvg,Role-averaged binary rule minus direct mean squared disagreement.
+primary.csv,allocation,"Portion of the split-minus-direct gap due to role variance, sign_split minus sign_averaged."
+primary.csv,k2gain,Historical two-block comparison of raw minus untruncated corrected loss on complementary blocks.
+primary.csv,success,True if all eight assignments are evaluable and the average gap exceeds 1e-14.
+thresholds.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+thresholds.csv,alpha,BH cutoff in discovery.
+thresholds.csv,beta,BH cutoff for the validation event.
+thresholds.csv,rows,Number of eligible discoveries for this study and discovery cutoff.
+thresholds.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+thresholds.csv,eligible,Evaluable assignments. Empty lists are not evaluable and remain in the denominator of the decision.
+thresholds.csv,wins,Count of strictly positive split-minus-direct disagreement gaps.
+thresholds.csv,first,"Gap on the first assignment, split minus direct."
+thresholds.csv,mean,Arithmetic mean of the split-minus-direct disagreement gap among evaluable assignments.
+thresholds.csv,median,Median gap among evaluable assignments.
+thresholds.csv,minimum,Smallest gap among evaluable assignments.
+thresholds.csv,maximum,Largest gap among evaluable assignments.
+thresholds.csv,q10,Tenth percentile of evaluable gaps.
+thresholds.csv,q90,Ninetieth percentile of evaluable gaps.
+thresholds.csv,negative,Count of negative gaps below the negative tolerance.
+thresholds.csv,ties,Count of comparisons inside the numerical tolerance.
+threshold_summary.csv,discovery,Discovery BH cutoff.
+threshold_summary.csv,validation,Validation BH cutoff.
+threshold_summary.csv,eligible,Number of studies with a nonempty list.
+threshold_summary.csv,positive,Evaluable studies with positive mean disagreement gap.
+threshold_summary.csv,negative,Evaluable studies with negative mean disagreement gap.
+threshold_summary.csv,empty,Number of studies without a discovery for this cutoff.
+forecast_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+forecast_summary.csv,rule,Forecast method or score used for ranking.
+forecast_summary.csv,rows,Number of eligible discoveries for this study and discovery cutoff.
+forecast_summary.csv,brier,Mean squared error for gene-level binary replication.
+forecast_summary.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+forecast_summary.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+forecast_summary.csv,halfBrier,Brier score for the fixed probability 0.5.
+forecast_summary.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+forecast_summary.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+forecast_summary.csv,meanP,Mean predicted replication probability.
+forecast_summary.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+forecast_summary.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+forecast_summary.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+forecast_summary.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+redraw_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+redraw_summary.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+redraw_summary.csv,eligible,Evaluable assignments. Empty lists are not evaluable and remain in the denominator of the decision.
+redraw_summary.csv,wins,Count of strictly positive split-minus-direct disagreement gaps.
+redraw_summary.csv,first,"Gap on the first assignment, split minus direct."
+redraw_summary.csv,mean,Arithmetic mean of the split-minus-direct disagreement gap among evaluable assignments.
+redraw_summary.csv,median,Median gap among evaluable assignments.
+redraw_summary.csv,minimum,Smallest gap among evaluable assignments.
+redraw_summary.csv,maximum,Largest gap among evaluable assignments.
+redraw_summary.csv,q10,Tenth percentile of evaluable gaps.
+redraw_summary.csv,q90,Ninetieth percentile of evaluable gaps.
+redraw_summary.csv,negative,Count of negative gaps below the negative tolerance.
+redraw_summary.csv,ties,Count of comparisons inside the numerical tolerance.
+redraw_summary.csv,conditionalMC_low,Lower endpoint of exact 95 percent binomial interval for the conditional randomization frequency.
+redraw_summary.csv,conditionalMC_high,"Upper endpoint of the same Monte Carlo interval, including all 24 assignments in the denominator."
+influ_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+influ_summary.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+influ_summary.csv,eligible,Evaluable assignments. Empty lists are not evaluable and remain in the denominator of the decision.
+influ_summary.csv,wins,Count of strictly positive split-minus-direct disagreement gaps.
+influ_summary.csv,first,"Gap on the first assignment, split minus direct."
+influ_summary.csv,mean,Arithmetic mean of the split-minus-direct disagreement gap among evaluable assignments.
+influ_summary.csv,median,Median gap among evaluable assignments.
+influ_summary.csv,minimum,Smallest gap among evaluable assignments.
+influ_summary.csv,maximum,Largest gap among evaluable assignments.
+influ_summary.csv,q10,Tenth percentile of evaluable gaps.
+influ_summary.csv,q90,Ninetieth percentile of evaluable gaps.
+influ_summary.csv,negative,Count of negative gaps below the negative tolerance.
+influ_summary.csv,ties,Count of comparisons inside the numerical tolerance.
+influ_summary.csv,first_reference,Original comparison on the first assignment before replacement.
+influ_summary.csv,max_abs_change,Largest absolute gap change after replacing one evaluation participant by the designated spare.
+influ_summary.csv,sign_reversals,Number of opposite-sign gaps. Ignore the structural zero when eligible is zero.
+leave_one_study.csv,omitted,Numeric component of the omitted GEO accession.
+leave_one_study.csv,eligible,Remaining studies with a discovery list.
+leave_one_study.csv,wins,Remaining studies meeting the primary directional comparison.
+leave_one_study.csv,average,Mean of the remaining evaluable study mean gaps.
+leave_one_study.csv,median,Median of the remaining evaluable study mean gaps.
+leave_one_study.csv,strict,Whether all remaining studies passed and at least three remained.
+archive_estimates.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+archive_estimates.csv,stage,"Stage of the workflow or named decision record. Main, finite and precise use separate sets of 8, 32 and 128 assignments."
+archive_estimates.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+archive_estimates.csv,method,"Risk estimator or comparator, with direct nonnegative correction denoted positive."
+archive_estimates.csv,archiveRisk,"Estimated risk relative to the assignment-mean replication rate, conditional on the archive and discovery."
+archive_estimates.csv,archiveRisk_jk,Delete-one-assignment jackknife Monte Carlo standard error for archiveRisk.
+archive_estimates.csv,riskSquared,Unbiased estimate of the square of archive risk using four distinct assignments.
+archive_estimates.csv,riskSquared_jk,Delete-one-assignment jackknife Monte Carlo standard error for riskSquared.
+archive_estimates.csv,mse,Estimated conditional mean squared error of the estimator relative to archive risk.
+archive_estimates.csv,mse_jk,Delete-one-assignment jackknife Monte Carlo standard error for mse.
+archive_estimates.csv,disagreement,Mean squared difference from the two-block disjoint reference.
+archive_estimates.csv,disagreement_jk,Delete-one-assignment jackknife Monte Carlo standard error for disagreement.
+archive_estimates.csv,mseGap,Comparator minus direct conditional mean squared error.
+archive_estimates.csv,mseGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for mseGap.
+archive_estimates.csv,disagreementGap,Comparator minus direct squared disagreement with the disjoint reference.
+archive_estimates.csv,disagreementGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for disagreementGap.
+archive_estimates.csv,excessGap,Disagreement gap minus conditional mean squared error gap.
+archive_estimates.csv,excessGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for excessGap.
+precision.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+precision.csv,stage,"Stage of the workflow or named decision record. Main, finite and precise use separate sets of 8, 32 and 128 assignments."
+precision.csv,n,"Number of random assignments or perturbations considered, including non-evaluable ones."
+precision.csv,method,"Risk estimator or comparator, with direct nonnegative correction denoted positive."
+precision.csv,archiveRisk,"Estimated risk relative to the assignment-mean replication rate, conditional on the archive and discovery."
+precision.csv,archiveRisk_jk,Delete-one-assignment jackknife Monte Carlo standard error for archiveRisk.
+precision.csv,riskSquared,Unbiased estimate of the square of archive risk using four distinct assignments.
+precision.csv,riskSquared_jk,Delete-one-assignment jackknife Monte Carlo standard error for riskSquared.
+precision.csv,mse,Estimated conditional mean squared error of the estimator relative to archive risk.
+precision.csv,mse_jk,Delete-one-assignment jackknife Monte Carlo standard error for mse.
+precision.csv,disagreement,Mean squared difference from the two-block disjoint reference.
+precision.csv,disagreement_jk,Delete-one-assignment jackknife Monte Carlo standard error for disagreement.
+precision.csv,mseGap,Comparator minus direct conditional mean squared error.
+precision.csv,mseGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for mseGap.
+precision.csv,disagreementGap,Comparator minus direct squared disagreement with the disjoint reference.
+precision.csv,disagreementGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for disagreementGap.
+precision.csv,excessGap,Disagreement gap minus conditional mean squared error gap.
+precision.csv,excessGap_jk,Delete-one-assignment jackknife Monte Carlo standard error for excessGap.
+precision.csv,reference,Mean of the two-block disjoint reference.
+precision.csv,reference_jk,Delete-one-assignment jackknife Monte Carlo standard error for reference.
+precision.csv,refMeanError,Estimated mean reference minus conditional archive risk.
+precision.csv,refMeanError_jk,Delete-one-assignment jackknife Monte Carlo standard error for refMeanError.
+precision.csv,directMinusRule,Mean of the direct estimate minus the comparison estimate.
+precision.csv,directMinusRule_jk,Delete-one-assignment jackknife Monte Carlo standard error for directMinusRule.
+precision.csv,dependence,Twice the covariance of the direct-minus-comparison estimate with the disjoint reference.
+precision.csv,dependence_jk,Delete-one-assignment jackknife Monte Carlo standard error for dependence.
+precision.csv,location,Twice the product of the mean direct-minus-comparison estimate and mean reference error.
+precision.csv,location_jk,Delete-one-assignment jackknife Monte Carlo standard error for location.
+precision.csv,observedSign,Sign of disagreementGap after applying the tolerance.
+precision.csv,targetSign,Sign of mseGap after applying the tolerance.
+precision.csv,reversed,True if the two nonzero signs differ.
+precision_flips.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+precision_flips.csv,method,"Risk estimator or comparator, with direct nonnegative correction denoted positive."
+precision_flips.csv,flip8,Reversal in the original eight assignments.
+precision_flips.csv,flip32,Reversal in the separate 32 assignments.
+precision_flips.csv,flip128,Reversal in the separate 128 assignments.
+precision_flips.csv,repeated,Reversal in the same direction in both the 32 and 128 sets.
+rational.csv,ones,Number of one-valued outcomes among eight exchangeable fixed slots.
+rational.csv,archiveRisk,Exact risk for a forecast of one half and the specified fixed number of successes.
+rational.csv,signed,Mean untruncated estimate on the evaluation blocks.
+rational.csv,H,Mean two-block disjoint reference.
+rational.csv,C,Mean nonnegative direct risk estimate.
+rational.csv,S,Mean single-split risk estimate.
+rational.csv,lossC,Mean squared disagreement between C and H.
+rational.csv,lossS,Mean squared disagreement between S and H.
+rational.csv,mseC,Conditional mean squared error of C.
+rational.csv,mseS,Conditional mean squared error of S.
+rational.csv,shift,Exact disagreement gap minus conditional error gap.
+rational.csv,variance,Mean conditional variance of the split estimate over allocations of roles.
+rational.csv,disagreementGap,Comparator minus direct squared disagreement with the disjoint reference.
+rational.csv,trueGap,Exact conditional mean squared error of S minus that of C.
+transfer_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+transfer_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+transfer_summary.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+transfer_summary.csv,mapped,Source discoveries with unambiguous name matches in the target.
+transfer_summary.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+transfer_summary.csv,panels,Number of full 12-pair target panels in a single assignment.
+transfer_summary.csv,historyRate,Mean historical outcome fraction on the specified mapped list.
+transfer_summary.csv,meanP,Mean predicted replication probability.
+transfer_summary.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+transfer_summary.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+transfer_summary.csv,brier,Mean squared error for gene-level binary replication.
+transfer_summary.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+transfer_summary.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+transfer_summary.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+transfer_summary.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+transfer_summary.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+transfer_summary.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+transfer_summary.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+transfer_summary.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+transfer_summary.csv,histGain,Historical constant Brier score minus the frozen gene forecast Brier score.
+transfer_summary.csv,biasPos,Count of 24 assignments where signed mean error exceeds 1e-14.
+transfer_summary.csv,biasMin,Minimum signed mean error over the 24 assignments.
+transfer_summary.csv,biasMax,Maximum signed mean error over the 24 assignments.
+transfer_summary.csv,biasMedian,Median signed mean error over the 24 assignments.
+transfer_summary.csv,gainPos,Count of 24 assignments where own-mean Brier gain exceeds 1e-14.
+transfer_summary.csv,gainMin,Minimum own-mean Brier gain over the 24 assignments.
+transfer_summary.csv,gainMax,Maximum own-mean Brier gain over the 24 assignments.
+transfer_summary.csv,gainMedian,Median own-mean Brier gain over the 24 assignments.
+transfer_summary.csv,histPos,Count of 24 assignments where historical-constant Brier gain exceeds 1e-14.
+transfer_summary.csv,histMin,Minimum historical-constant Brier gain over the 24 assignments.
+transfer_summary.csv,histMax,Maximum historical-constant Brier gain over the 24 assignments.
+transfer_summary.csv,histMedian,Median historical-constant Brier gain over the 24 assignments.
+transfer_summary.csv,yPos,Count of 24 assignments where target outcome rate exceeds 1e-14.
+transfer_summary.csv,yMin,Minimum target outcome rate over the 24 assignments.
+transfer_summary.csv,yMax,Maximum target outcome rate over the 24 assignments.
+transfer_summary.csv,yMedian,Median target outcome rate over the 24 assignments.
+transfer_support.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+transfer_support.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+transfer_support.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+transfer_support.csv,mapped,Source discoveries with unambiguous name matches in the target.
+transfer_support.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+transfer_support.csv,panels,Number of full 12-pair target panels in a single assignment.
+transfer_support.csv,historyRate,Mean historical outcome fraction on the specified mapped list.
+transfer_support.csv,twoCov,"Twice the across-gene covariance between probability and outcome, averaged over comparisons."
+transfer_support.csv,spread,Mean within-pilot across-gene variance of predictions using the population divisor.
+transfer_support.csv,mismatch,Average squared difference between mean pilot probability and target event rate.
+transfer_support.csv,oraclePrev,Mean score of a constant set to the observed event fraction in its own panel.
+transfer_support.csv,separation,"Twice the covariance minus the forecast spread, equal to the gain over the own mean."
+transfer_support.csv,impliedBrier,Brier score calculated by the exact covariance expansion.
+transfer_support.csv,excessOverOraclePrev,Brier score minus the score of the observed-rate constant.
+transfer_support.csv,lossLo,Minimum Brier score compatible with unobserved labels over the full source list.
+transfer_support.csv,lossHi,Maximum compatible full-list Brier score.
+transfer_support.csv,gainLo,Lower bound on the full-list Brier gain over the pilot's full-list mean.
+transfer_support.csv,gainHi,Upper bound on the same Brier gain.
+transfer_support.csv,gainHistLo,Lower bound on the full-list gain over the historical rate.
+transfer_support.csv,gainHistHi,Upper bound on the same gain.
+rate_bounds.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+rate_bounds.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+rate_bounds.csv,full,"Number of historical discoveries, including unmatched entries."
+rate_bounds.csv,mapped,Source discoveries with unambiguous name matches in the target.
+rate_bounds.csv,fullMean,Mean historical prediction over all source entries.
+rate_bounds.csv,mappedRate,Observed fraction on mapped entries alone.
+rate_bounds.csv,rateLo,Minimum full-list event rate if all unmatched entries are non-events.
+rate_bounds.csv,rateHi,Maximum rate if all unmatched entries are events.
+rate_bounds.csv,biasLo,Lower limit on predicted minus observed fraction for the full historical list.
+rate_bounds.csv,biasHi,Upper limit on predicted minus observed fraction for the full historical list.
+rate_bounds.csv,missingTipping,"Event rate among unmatched entries that would make full-list bias zero. Values outside [0,1] are infeasible."
+rate_bounds.csv,identified,"Sign of full-list mean error under every completion, or ambiguous when that sign can change."
+rate_bounds.csv,drawsOver,Assignments with overprediction under every completion.
+rate_bounds.csv,drawsUnder,Assignments with underprediction under every completion.
+rate_bounds.csv,drawsUnresolved,Assignments with an unidentified sign after allowing all missing outcomes.
+rate_bounds.csv,allDrawsLo,Lowest full-list bias lower bound over 24 assignments.
+rate_bounds.csv,allDrawsHi,Highest full-list bias upper bound over 24 assignments.
+transfer_bins.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+transfer_bins.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+transfer_bins.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+transfer_bins.csv,bin,"Probability interval index from 0 to 9, equal to floor of ten times probability capped at nine."
+transfer_bins.csv,encounters,Number of pilot–gene entries in this bin.
+transfer_bins.csv,genes,Number of distinct genes in the selected bin or support.
+transfer_bins.csv,predicted,Mean forecast probability among entries in the bin.
+transfer_bins.csv,observed,Mean target outcome over corresponding pilot–gene entries and complete first-assignment panels.
+comparator_first.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+comparator_first.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+comparator_first.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+comparator_first.csv,support,Native mapping to the target or shared mapping to all six new skin studies.
+comparator_first.csv,genes,Number of distinct genes in the selected bin or support.
+comparator_first.csv,panels,Number of full 12-pair target panels in a single assignment.
+comparator_first.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+comparator_first.csv,brier,Mean squared error for gene-level binary replication.
+comparator_first.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+comparator_first.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+comparator_first.csv,halfBrier,Brier score for the fixed probability 0.5.
+comparator_first.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+comparator_first.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+comparator_first.csv,meanP,Mean predicted replication probability.
+comparator_first.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+comparator_first.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+comparator_first.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+comparator_first.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+comparator_first.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+comparator_first.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+comparator_first.csv,gainHistory,Historical constant Brier score minus the frozen gene forecast Brier score.
+comparator_first.csv,empirical,Brier score using gene-specific rates in the other 13 source panels.
+comparator_first.csv,empiricalRank,Rank loss using those historical gene-specific rates.
+comparator_first.csv,gainEmpirical,Gene-specific historical Brier score minus the mean Brier score for individual frozen pilots.
+comparator_first.csv,ensemble,Brier score after averaging predictions by gene over all 14 source pilots.
+comparator_first.csv,ensembleRank,Rank loss of the 14-pilot ensemble.
+comparator_first.csv,pilotVariance,"Average across-pilot probability variance by gene, divisor 14. Equals the Brier reduction by averaging."
+comparator_first.csv,ensembleVsEmpirical,Historical gene-specific Brier score minus ensemble Brier score.
+shortlist_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+shortlist_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+shortlist_summary.csv,rule,Forecast method or score used for ranking.
+shortlist_summary.csv,mapped,Source discoveries with unambiguous name matches in the target.
+shortlist_summary.csv,panels,Number of full 12-pair target panels in a single assignment.
+shortlist_summary.csv,pilotCount,Source score vectors. One discovery vector or 14 pilot vectors.
+shortlist_summary.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+shortlist_summary.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+shortlist_summary.csv,brier,Mean squared error for gene-level binary replication.
+shortlist_summary.csv,shortlist,"Number of selected gene positions, with fractional weight across ties."
+shortlist_summary.csv,expectedCalls,"Sum of predicted probabilities for 100 positions, averaged over pilot rankings."
+shortlist_summary.csv,observedCalls,Replications among the selected 100 positions averaged over the first assignment and available scores.
+shortlist_summary.csv,uniformCalls,Expected number among 100 uniformly selected mapped entries given the observed panel rates.
+shortlist_summary.csv,shortlistError,Predicted minus observed calls per 100 selected genes.
+shortlist_summary.csv,observedCallsMin,Smallest observedCalls across 24 assignments.
+shortlist_summary.csv,observedCallsMax,Largest observedCalls across 24 assignments.
+shortlist_summary.csv,rankLossMin,Smallest rankLoss across 24 assignments.
+shortlist_summary.csv,rankLossMax,Largest rankLoss across 24 assignments.
+shortlist_summary.csv,brierMin,Smallest brier across 24 assignments.
+shortlist_summary.csv,brierMax,Largest brier across 24 assignments.
+shortlist_summary.csv,observedCallsVsDiscovery,First-assignment observedCalls for this ranking minus the same quantity for discovery alone.
+shortlist_summary.csv,rankLossVsDiscovery,First-assignment rankLoss for this ranking minus the same quantity for discovery alone.
+shortlist_summary.csv,observedCallsVsVoom,First-assignment observedCalls for this ranking minus the same quantity for the voom pilot.
+shortlist_summary.csv,rankLossVsVoom,First-assignment rankLoss for this ranking minus the same quantity for the voom pilot.
+shortlist_summary.csv,brierVsVoom,First-assignment brier for this ranking minus the same quantity for the voom pilot.
+shortlist_draws.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+shortlist_draws.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+shortlist_draws.csv,rule,Forecast method or score used for ranking.
+shortlist_draws.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+shortlist_draws.csv,mapped,Source discoveries with unambiguous name matches in the target.
+shortlist_draws.csv,panels,Number of full 12-pair target panels in a single assignment.
+shortlist_draws.csv,pilotCount,Source score vectors. One discovery vector or 14 pilot vectors.
+shortlist_draws.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+shortlist_draws.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+shortlist_draws.csv,brier,Mean squared error for gene-level binary replication.
+shortlist_draws.csv,shortlist,"Number of selected gene positions, with fractional weight across ties."
+shortlist_draws.csv,expectedCalls,"Sum of predicted probabilities for 100 positions, averaged over pilot rankings."
+shortlist_draws.csv,observedCalls,Replications among the selected 100 positions averaged over the first assignment and available scores.
+shortlist_draws.csv,uniformCalls,Expected number among 100 uniformly selected mapped entries given the observed panel rates.
+shortlist_draws.csv,shortlistError,Predicted minus observed calls per 100 selected genes.
+shortlist_draws.csv,observedCallsVsDiscovery,Observed calls for the given ranker minus those for discovery strength within this assignment.
+shortlist_draws.csv,rankLossVsDiscovery,Rank loss for this ranker minus that for discovery strength in the same assignment.
+shortlist_draws.csv,observedCallsVsVoom,Observed calls for this ranker minus those for voom in the same assignment.
+shortlist_draws.csv,rankLossVsVoom,Rank loss for this ranker minus that for voom within this assignment.
+shortlist_draws.csv,brierVsVoom,Brier score for this ranking method minus that for voom within this assignment. Missing for discovery without probabilities.
+yield_panels.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+yield_panels.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+yield_panels.csv,benchmark,"Constant comparator. Own denotes each pilot mean, history denotes the mean rate of its other 13 historical panels."
+yield_panels.csv,mapped,Source discoveries with unambiguous name matches in the target.
+yield_panels.csv,panels,Number of full 12-pair target panels in a single assignment.
+yield_panels.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+yield_panels.csv,panel,One-based index of a complete panel in this target assignment.
+yield_panels.csv,events,Replicating genes in this panel among all mapped genes.
+yield_panels.csv,observedGain,"Realized comparator Brier loss minus the frozen pilot loss, averaged over pilots for this panel."
+yield_panels.csv,lowerLimit,"Lowest possible mean gain over shared binary labels at the observed panel event count. In the summary, first-assignment mean across panels."
+yield_panels.csv,upperLimit,"Highest possible mean gain over shared binary labels at the observed panel event count. In the summary, first-assignment mean across panels."
+yield_panels.csv,cannotWin,The upper bound for this panel is at most 1e-14.
+yield_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+yield_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+yield_summary.csv,benchmark,"Constant comparator. Own denotes each pilot mean, history denotes the mean rate of its other 13 historical panels."
+yield_summary.csv,mapped,Source discoveries with unambiguous name matches in the target.
+yield_summary.csv,panels,Number of full 12-pair target panels in a single assignment.
+yield_summary.csv,intercept,Mean gain if there were zero events in a panel.
+yield_summary.csv,smallestWinCount,Fewest positive events among mapped genes permitting a gain above 1e-14 in a single panel.
+yield_summary.csv,largestWinCount,Greatest event count permitting a gain above 1e-14 in a single panel.
+yield_summary.csv,firstRate,First-assignment observed fraction across all complete panels in this view.
+yield_summary.csv,firstGain,First-assignment comparator loss minus the pilot loss for the indicated benchmark.
+yield_summary.csv,lowerLimit,"Lowest possible mean gain over shared binary labels at the observed panel event count. In the summary, first-assignment mean across panels."
+yield_summary.csv,upperLimit,"Highest possible mean gain over shared binary labels at the observed panel event count. In the summary, first-assignment mean across panels."
+yield_summary.csv,upperMin,Minimum among the mean upper limits of 24 initial assignments.
+yield_summary.csv,upperMax,Maximum among the mean upper limits of 24 initial assignments.
+yield_summary.csv,cannotWinDraws,Number of 24 assignments with mean upper limit at most 1e-14.
+yield_summary.csv,mustWinDraws,Number of 24 assignments with mean lower limit above 1e-14.
+yield_summary.csv,outcomeWins,Number of 24 assignments with a realized mean gain above 1e-14.
+transport_panels.csv,panel,One-based index of a complete panel in this target assignment.
+transport_panels.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+transport_panels.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+transport_panels.csv,mapped,Source discoveries with unambiguous name matches in the target.
+transport_panels.csv,total,Number of entries in the full historical source list.
+transport_panels.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+transport_panels.csv,brier,Mean squared error for gene-level binary replication.
+transport_panels.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+transport_panels.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+transport_panels.csv,halfBrier,Brier score for the fixed probability 0.5.
+transport_panels.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+transport_panels.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+transport_panels.csv,meanP,Mean predicted replication probability.
+transport_panels.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+transport_panels.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+transport_panels.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+transport_panels.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+transport_panels.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+transport_panels.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+transport_panels.csv,fullBest,"Minimum possible Brier score on all 5141 source entries, keeping mapped outcomes fixed."
+transport_panels.csv,fullWorst,"Maximum possible Brier score on all 5141 source entries, keeping mapped outcomes fixed."
+mixed_panels.csv,panel,One-based index of a complete panel in this target assignment.
+mixed_panels.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+mixed_panels.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+mixed_panels.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+mixed_panels.csv,mapped,Source discoveries with unambiguous name matches in the target.
+mixed_panels.csv,total,Number of entries in the full historical source list.
+mixed_panels.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+mixed_panels.csv,brier,Mean squared error for gene-level binary replication.
+mixed_panels.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+mixed_panels.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+mixed_panels.csv,halfBrier,Brier score for the fixed probability 0.5.
+mixed_panels.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+mixed_panels.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+mixed_panels.csv,meanP,Mean predicted replication probability.
+mixed_panels.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+mixed_panels.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+mixed_panels.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+mixed_panels.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+mixed_panels.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+mixed_panels.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+ad_panels.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+ad_panels.csv,mapped,Source discoveries with unambiguous name matches in the target.
+ad_panels.csv,total,Number of entries in the full historical source list.
+ad_panels.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+ad_panels.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+ad_panels.csv,panel,One-based index of a complete panel in this target assignment.
+ad_panels.csv,brier,Mean squared error for gene-level binary replication.
+ad_panels.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+ad_panels.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+ad_panels.csv,halfBrier,Brier score for the fixed probability 0.5.
+ad_panels.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+ad_panels.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+ad_panels.csv,meanP,Mean predicted replication probability.
+ad_panels.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+ad_panels.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+ad_panels.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+ad_panels.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+ad_panels.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+ad_panels.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+mix_draws.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+mix_draws.csv,psoriasis,Psoriasis pairs among 12. Minus one designates a separate 12-of-13 atopic enumeration.
+mix_draws.csv,code,Anonymous repeated-panel index in the restricted pathways.
+mix_draws.csv,obsMinusMean,"Observed replication fraction minus the forecast mean, the negative of bias."
+mix_draws.csv,gainHist,Historical constant Brier score minus the frozen gene forecast Brier score.
+mix_draws.csv,brier,Mean squared error for gene-level binary replication.
+mix_draws.csv,constant,Brier score for a constant equal to the pilot's own mean probability.
+mix_draws.csv,gainBrier,Own-mean constant Brier score minus the gene forecast Brier score.
+mix_draws.csv,halfBrier,Brier score for the fixed probability 0.5.
+mix_draws.csv,rankLoss,One minus AUROC using midranks. Single-class panels do not enter this score.
+mix_draws.csv,rateMAE,Mean absolute difference between the pilot forecast mean and the observed fraction.
+mix_draws.csv,meanP,Mean predicted replication probability.
+mix_draws.csv,meanY,"Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+mix_draws.csv,bias,Mean forecast minus observed fraction. Positive is overprediction.
+mix_draws.csv,comparisons,Number of pilot–outcome panel comparisons for scoring probabilities.
+mix_draws.csv,validRank,Comparisons with at least one replicated and one nonreplicated gene.
+mix_draws.csv,historyBrier,Brier score of the constant from the other 13 historical panels.
+mix_draws.csv,historyMAE,Mean absolute error of that historical constant in predicting the target replication fraction.
+mix_paths.csv,draw,One-based assignment index within this analysis. One is the original assignment in the primary transfer.
+mix_paths.csv,endpoint_difference,Observed fraction at 12 psoriasis pairs minus that at zero on the same path.
+mix_paths.csv,positive_steps,One-pair substitutions that increase the observed fraction.
+mix_paths.csv,upcrossings,Steps that move the observed rate from at or below the forecast to above it.
+swap_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+swap_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+swap_summary.csv,kind,"All exchanges, exchanges with an unused participant or exchanges between panels."
+swap_summary.csv,n,"Number of one-pair exchanges of this kind, omitting the first assignment."
+swap_summary.csv,meanYFirst,"Original value for meanY. Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+swap_summary.csv,meanYMin,"Minimum after exchange for meanY. Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+swap_summary.csv,meanYMax,"Maximum after exchange for meanY. Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+swap_summary.csv,meanYMedian,"Median after exchange for meanY. Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+swap_summary.csv,meanYMaxChange,"Largest absolute change from the original assignment for meanY. Mean fraction of mapped genes with directional replication, or fraction of local discoveries replicated."
+swap_summary.csv,biasFirst,Original value for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,biasMin,Minimum after exchange for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,biasMax,Maximum after exchange for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,biasMedian,Median after exchange for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,biasMaxChange,Largest absolute change from the original assignment for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,brierFirst,Original value for brier. Mean squared error for gene-level binary replication.
+swap_summary.csv,brierMin,Minimum after exchange for brier. Mean squared error for gene-level binary replication.
+swap_summary.csv,brierMax,Maximum after exchange for brier. Mean squared error for gene-level binary replication.
+swap_summary.csv,brierMedian,Median after exchange for brier. Mean squared error for gene-level binary replication.
+swap_summary.csv,brierMaxChange,Largest absolute change from the original assignment for brier. Mean squared error for gene-level binary replication.
+swap_summary.csv,gainBrierFirst,Original value for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainBrierMin,Minimum after exchange for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainBrierMax,Maximum after exchange for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainBrierMedian,Median after exchange for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainBrierMaxChange,Largest absolute change from the original assignment for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainHistoryFirst,Original value for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,gainHistoryMin,Minimum after exchange for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,gainHistoryMax,Maximum after exchange for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,gainHistoryMedian,Median after exchange for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,gainHistoryMaxChange,Largest absolute change from the original assignment for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,rateMAEFirst,Original value for rateMAE. Mean absolute difference between the pilot forecast mean and the observed fraction.
+swap_summary.csv,rateMAEMin,Minimum after exchange for rateMAE. Mean absolute difference between the pilot forecast mean and the observed fraction.
+swap_summary.csv,rateMAEMax,Maximum after exchange for rateMAE. Mean absolute difference between the pilot forecast mean and the observed fraction.
+swap_summary.csv,rateMAEMedian,Median after exchange for rateMAE. Mean absolute difference between the pilot forecast mean and the observed fraction.
+swap_summary.csv,rateMAEMaxChange,Largest absolute change from the original assignment for rateMAE. Mean absolute difference between the pilot forecast mean and the observed fraction.
+swap_summary.csv,rankLossFirst,Original value for rankLoss. One minus AUROC using midranks. Single-class panels do not enter this score.
+swap_summary.csv,rankLossMin,Minimum after exchange for rankLoss. One minus AUROC using midranks. Single-class panels do not enter this score.
+swap_summary.csv,rankLossMax,Maximum after exchange for rankLoss. One minus AUROC using midranks. Single-class panels do not enter this score.
+swap_summary.csv,rankLossMedian,Median after exchange for rankLoss. One minus AUROC using midranks. Single-class panels do not enter this score.
+swap_summary.csv,rankLossMaxChange,Largest absolute change from the original assignment for rankLoss. One minus AUROC using midranks. Single-class panels do not enter this score.
+swap_summary.csv,biasPositive,Count of exchanges with a positive result for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,biasReversals,Count with nonzero sign opposite to the baseline for bias. Mean forecast minus observed fraction. Positive is overprediction.
+swap_summary.csv,gainBrierPositive,Count of exchanges with a positive result for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainBrierReversals,Count with nonzero sign opposite to the baseline for gainBrier. Own-mean constant Brier score minus the gene forecast Brier score.
+swap_summary.csv,gainHistoryPositive,Count of exchanges with a positive result for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,gainHistoryReversals,Count with nonzero sign opposite to the baseline for gainHistory. Historical constant Brier score minus the frozen gene forecast Brier score.
+swap_summary.csv,noRank,Assignments with no valid panel for ranking.
+pool_decisions.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+pool_decisions.csv,design,Complete enumeration of 12 of 18 people or sample of full divisions of 24 people.
+pool_decisions.csv,assignments,"Number of complete assignments scored in this exercise, excluding any extra weight for prior sensitivity draws."
+pool_decisions.csv,perAssignment,Number of disjoint target panels averaged per assignment.
+pool_decisions.csv,sharedPanels,Number of distinct 12-person sets also found in the earlier assignments or perturbations.
+pool_decisions.csv,duplicatePanels,Repeated panel occurrences in excess of distinct 12-person sets.
+pool_decisions.csv,firstGain,Primary first-assignment difference in Brier scores against the own-mean constant.
+pool_decisions.csv,atOrBelowFirst,Assignments with gain no higher than the primary gain plus tolerance.
+pool_decisions.csv,fractionAtOrBelow,Fraction at or below the primary gain including numerical ties.
+pool_decisions.csv,favorable,Number meeting the directional condition.
+pool_decisions.csv,winProbability,Fraction of assignments with gain over the own-mean constant greater than 1e-14.
+pool_decisions.csv,negative,Count of negative gaps below the negative tolerance.
+pool_decisions.csv,ties,Count of comparisons inside the numerical tolerance.
+pool_decisions.csv,historyWins,Assignments favoring the gene probabilities over the historical constant.
+pool_decisions.csv,historyLosses,Assignments favoring the historical constant over the gene probabilities.
+pool_decisions.csv,underestimate,Assignments where the mean forecast was below the observed fraction.
+pool_decisions.csv,overestimate,Assignments where the mean forecast was above the observed fraction.
+pool_decisions.csv,underForAllLabels,Assignments with full-list underprediction regardless of all missing labels.
+pool_decisions.csv,invalidRankPanels,Panels excluded only from the rank metric because all outcomes were alike.
+pool_decisions.csv,mcLo,Exact 95 percent binomial lower endpoint for the sampled favorable fraction. Blank for a census.
+pool_decisions.csv,mcHi,Corresponding upper endpoint. This interval measures assignment sampling only.
+pool_scores.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+pool_scores.csv,quantity,Score named by the column dictionary. One row per summary or percentile.
+pool_scores.csv,n,Assignments with a defined value for the quantity.
+pool_scores.csv,minimum,Lowest value of the indicated quantity.
+pool_scores.csv,p10,Tenth percentile for the indicated quantity.
+pool_scores.csv,median,Median of the indicated quantity.
+pool_scores.csv,p90,Ninetieth percentile for the indicated quantity.
+pool_scores.csv,maximum,Highest value of the indicated quantity.
+pool_scores.csv,mean,Mean of the indicated quantity.
+pool_graph.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+pool_graph.csv,panels,All 18564 distinct sets of 12 among the 18 eligible paired individuals.
+pool_graph.csv,neighbors,"Adjacent sets per panel, 12 inclusions times six exclusions."
+pool_graph.csv,edges,Number of unordered adjacent pairs of panels.
+pool_graph.csv,crossing,Unordered edges where only one endpoint passed the frozen gain rule.
+pool_graph.csv,crossFraction,Fraction of unordered edges that crossed the gain rule.
+pool_graph.csv,lossGivenWin,Probability of losing favorable status after one uniform exchange from a uniform favorable panel.
+pool_graph.csv,winGivenLoss,Probability of gaining favorable status after one uniform exchange from a uniform non-favorable panel.
+pool_graph.csv,firstChanges,Number of adjacent panels changing the first panel's favorable status.
+pool_graph.csv,alwaysSame,Panels whose entire one-exchange neighborhood has the same status as the panel.
+pool_graph.csv,medianAbsStep,Median absolute gain difference over unordered neighboring panels.
+pool_graph.csv,maxAbsStep,Maximum absolute gain difference over unordered neighboring panels.
+pool_graph.csv,omitMin,Smallest favorable fraction across the 18 leave-one-person-out collections.
+pool_graph.csv,omitMax,Largest corresponding favorable fraction.
+pool_graph.csv,omittedPanels,Number of eligible panels in each leave-one-person-out collection.
+pool_centiles.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+pool_centiles.csv,quantity,Score named by the column dictionary. One row per summary or percentile.
+pool_centiles.csv,percentile,"Integer percentile from 0 to 100, using linear interpolation."
+pool_centiles.csv,value,Corresponding value of the indicated score.
+external_reference.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+external_reference.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+external_reference.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+external_reference.csv,mapped,Source discoveries with unambiguous name matches in the target.
+external_reference.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+external_reference.csv,panels,Number of full 12-pair target panels in a single assignment.
+external_reference.csv,historyRate,Mean historical outcome fraction on the specified mapped list.
+external_reference.csv,internal,Mean reference from the eight held-out historical panels.
+external_reference.csv,external,Mean reference combining unused source forecasts with disjoint new target panels.
+external_reference.csv,externalMin,Smallest external reference over 24 target assignments.
+external_reference.csv,externalMax,Largest external reference over 24 target assignments.
+external_reference.csv,splitIn,Single-split minus direct squared disagreement with the internal reference.
+external_reference.csv,rawIn,Raw minus direct squared disagreement with the internal reference.
+external_reference.csv,averagedIn,Role-averaged minus direct squared disagreement with the internal reference.
+external_reference.csv,splitGap,Single-split minus direct squared disagreement with the first external reference.
+external_reference.csv,averagedGap,Role-averaged minus direct squared disagreement with the first external reference.
+external_reference.csv,rawGap,Raw minus direct squared disagreement with the first external reference.
+rate_curves.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+rate_curves.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+rate_curves.csv,section,"Primary transfer, mixed-study extension or atopic follow-up, coded transport, mixed or ad."
+rate_curves.csv,mapped,Source discoveries with unambiguous name matches in the target.
+rate_curves.csv,coverage,Fraction of the original 5141 entries mapped to the target.
+rate_curves.csv,panels,Number of full 12-pair target panels in a single assignment.
+rate_curves.csv,historyRate,Mean historical outcome fraction on the specified mapped list.
+rate_curves.csv,method,"Risk estimator or comparator, with direct nonnegative correction denoted positive."
+rate_curves.csv,a,Constant term in the ideal comparator-minus-direct loss gap as a function of the target rate.
+rate_curves.csv,b,Linear coefficient in the quadratic gap.
+rate_curves.csv,c,Coefficient of the squared target rate.
+rate_curves.csv,xLow,Target fraction minimizing the gap on the unit interval.
+rate_curves.csv,xHigh,Target fraction maximizing the gap on the unit interval.
+rate_curves.csv,minimum,Minimum of the ideal comparison over all possible target fractions.
+rate_curves.csv,maximum,Maximum of the ideal comparison over all possible target fractions.
+rate_curves.csv,root1,First zero of the gap on the unit interval if present.
+rate_curves.csv,root2,Second zero on the unit interval if present.
+rate_curves.csv,roleVariance,Mean conditional variance of the source split rule across roles for this support.
+rate_curves.csv,firstGap,Observed comparator-minus-direct loss gap using the first external panel reference where defined.
+rate_curves.csv,winCount,Positive comparator-minus-direct external reference gaps over 24 target assignments.
+rate_curves.csv,minGap,Lowest observed external reference gap over 24 assignments.
+rate_curves.csv,maxGap,Highest observed external reference gap over 24 assignments.
+skin_event_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+skin_event_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+skin_event_summary.csv,panels,Number of full 12-pair target panels in a single assignment.
+skin_event_summary.csv,mapped,Source discoveries with unambiguous name matches in the target.
+skin_event_summary.csv,allPanels,Count of panels across the 24 assignments with reuse.
+skin_event_summary.csv,emptyAll,Panel occurrences with no mapped replications across the 24 assignments.
+skin_event_summary.csv,minDepth,Minimum pre-mask library size among the first panels.
+skin_event_summary.csv,medianDepth,Mean of first-panel median pre-mask library sizes.
+skin_event_summary.csv,maxDepth,Maximum pre-mask library size among the first panels.
+skin_event_summary.csv,testedAll,Mean number of rows tested after the native mask and filtering in the first assignment.
+skin_event_summary.csv,hitsAll,"Mean number of BH rejections across the native assay in the first assignment, either direction."
+skin_event_summary.csv,filteredRate,Fraction of mapped entries outside the tested set.
+skin_event_summary.csv,zeroRate,Fraction of mapped entries with a tested log fold change equal to zero.
+skin_event_summary.csv,concordance,"Fraction of all mapped entries with a tested, strictly concordant sign."
+skin_event_summary.csv,oppositeRate,Fraction of all mapped entries with a sign opposite to discovery.
+skin_event_summary.csv,sameNonsigRate,Fraction with the discovery sign and adjusted value above 0.05.
+skin_event_summary.csv,sameSigRate,Fraction with the discovery sign and adjusted value at most 0.05.
+skin_event_summary.csv,oppositeSigRate,Fraction with opposite sign and adjusted value at most 0.05.
+skin_event_summary.csv,same01Rate,Directional fraction at validation cutoff 0.01.
+skin_event_summary.csv,same10Rate,Directional fraction at validation cutoff 0.10.
+skin_event_summary.csv,givenSame,Mean fraction significant at 0.05 among concordant entries within panels.
+skin_event_summary.csv,medianAbsLogFC,Mean of panel medians of absolute log2 fold change among tested mapped entries.
+skin_event_summary.csv,medianAlignedStat,Mean of panel medians of signed quasi-likelihood statistic aligned with discovery.
+skin_event_summary.csv,lowConcordance,Minimum sign concordance among all target panels in 24 assignments.
+skin_event_summary.csv,highConcordance,Maximum sign concordance among the same panels.
+skin_event_summary.csv,lowSame,Minimum directional replication fraction across those panels.
+skin_event_summary.csv,highSame,Maximum directional replication fraction across those panels.
+boundary_summary.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+boundary_summary.csv,view,Target population. GSE306437 psoriasis and atopic subsets overlap the mixed view.
+boundary_summary.csv,comparisons,Number of aligned source and target panel pairs used for swapping BH boundaries.
+boundary_summary.csv,sourceC,Mean source nominal BH critical value on the unadjusted p-value scale.
+boundary_summary.csv,targetC,Mean target nominal BH critical value on the unadjusted p-value scale.
+boundary_summary.csv,sourceRate,Directional discovery fraction at the source's own critical value.
+boundary_summary.csv,targetRate,Directional discovery fraction at the target's own critical value.
+boundary_summary.csv,curveAtSource,Target minus source fraction at the source threshold.
+boundary_summary.csv,curveAtTarget,Target minus source fraction at the target threshold.
+boundary_summary.csv,boundaryOnSource,Effect of changing from source to target threshold on source evidence.
+boundary_summary.csv,boundaryOnTarget,Effect of changing from source to target threshold on target evidence.
+boundary_summary.csv,curve,Mean of the two signed evidence contributions at fixed thresholds.
+boundary_summary.csv,boundary,Mean of the two threshold contributions at fixed evidence.
+boundary_summary.csv,shift,"Target rate minus source rate, equal to curve plus boundary."
+boundary_summary.csv,sourceMinusForecast,Source event fraction minus mean forecast on the target support.
+boundary_summary.csv,targetMinusForecast,Target event fraction minus mean forecast on the target support.
+quick_audit.csv,section,"Procedure denotes the five large studies. Forecasts denotes the six scheduled skin transfers, including the sensitivity-only series."
+quick_audit.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+quick_audit.csv,checkedScalars,Number of defined primary or first-assignment quantities checked with the Python standard library.
+quick_audit.csv,largestDifference,"Maximum absolute difference versus the main workflow, across checked numeric values."
+matrix_comparison.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+matrix_comparison.csv,potential,Number of metadata-based candidate pairs before requiring both count columns.
+matrix_comparison.csv,retained,Number of retained pairs in the independently rebuilt matrix.
+matrix_comparison.csv,libraries,Number of case and comparison columns together.
+matrix_comparison.csv,rows,Full native feature count.
+matrix_comparison.csv,verified_cells,Number of integer count entries compared.
+matrix_comparison.csv,mismatches,Number of count disagreements.
+design_audit.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+design_audit.csv,eligible,Eligible pairs in the study.
+design_audit.csv,features,Number of rows in the count matrix.
+design_audit.csv,named,Rows with a nonempty resolved label.
+design_audit.csv,maskRows,Rows named in the reserved exclusion panel.
+design_audit.csv,mappedRows,"Number of features mapped for direct transfer, zero for source and local procedures."
+design_audit.csv,requestedFits,"Assay jobs in the main job files including the precision check, excluding extended panel batches and BH diagnostics."
+sentinel_both.csv,alternate,"True for reordered pairs and centered coding, false for independently reconstructed nominal coding."
+sentinel_both.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+sentinel_both.csv,stage,"Stage of the workflow or named decision record. Main, finite and precise use separate sets of 8, 32 and 128 assignments."
+sentinel_both.csv,job,Anonymous assay label.
+sentinel_both.csv,pairs,Number of participants with two eligible libraries.
+sentinel_both.csv,filtered,Rows that passed filtering.
+sentinel_both.csv,min_q,Minimum adjusted value across tested rows.
+sentinel_both.csv,hits_05,Nonzero discoveries at 0.05 after removing reserved rows.
+sentinel_both.csv,minimum_library,Minimum library depth after applying the assay mask if required.
+sentinel_both.csv,maximum_library,Maximum corresponding library depth.
+sentinel_both.csv,max_q_error,Largest absolute difference from the original adjusted values.
+sentinel_both.csv,max_stat_error,Largest absolute difference across recorded quantities.
+sentinel_both.csv,QL_decision_mismatches,Sum of directional-call changes over the three cutoffs.
+sentinel_both.csv,pass,All tolerances met in this sentinel refit. Failures for alternative parametrizations remain visible.
+independent_R.csv,group,"Study, study view or computational subset in the independent R check."
+independent_R.csv,stat,Set of comparisons checked in the independent implementation.
+independent_R.csv,rows,Number of units checked in the indicated calculation.
+independent_R.csv,max_error,Largest absolute numerical discrepancy for the given audit.
+build_all.csv,stage,"Stage of the workflow or named decision record. Main, finite and precise use separate sets of 8, 32 and 128 assignments."
+build_all.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+build_all.csv,completedFits,Full fit outputs compared between two installations.
+build_all.csv,differentFitSHA256,Count of fit-array SHA-256 differences.
+build_all.csv,differentAuxiliarySHA256,Count of different base completion markers or extended packed event digests.
+build_inputs.csv,file,Path or basename of the compared file.
+build_inputs.csv,components,Number of arrays or columns compared.
+build_inputs.csv,numeric,Count of floating-point entries compared numerically.
+build_inputs.csv,otherExact,"Count of labels, indices and other entries checked for equality."
+build_inputs.csv,maxNumericDifference,Largest absolute numeric difference.
+build_inputs.csv,sameBytes,Binary file identity. Compressed containers may differ even if their array contents match.
+count_tables.csv,table,File compared with the reference output.
+count_tables.csv,rows,Result rows checked.
+count_tables.csv,columns,Number of result columns checked.
+count_tables.csv,max_numeric_error,Largest absolute difference among nonmissing numeric values.
+replay_tables.csv,table,File compared with the reference output.
+replay_tables.csv,rows,Result rows checked.
+replay_tables.csv,columns,Number of result columns checked.
+replay_tables.csv,max_numeric_error,Largest absolute difference among nonmissing numeric values.
+public_release.csv,tag,"Earlier GitHub release tag, excluding the present analysis."
+public_release.csv,publishedUTC,Publication time in UTC recorded by the public GitHub release API. This concerns the earlier software only.
+public_release.csv,publicPage,Release page hyperlink.
+public_release.csv,releaseRecord,Public metadata URL for the GitHub release identifier.
+public_release.csv,commit,Immutable object ID of the historical Git commit resolved from the tag at the time of checking.
+public_release.csv,commitUTC,"Historical commit date reported by the GitHub connector, in UTC."
+public_release.csv,commitPage,Historical commit page on GitHub.
+public_release.csv,manifestURL,Link to the prior SHA-256 inventory at the recorded full commit.
+public_release.csv,manifestBlob,Git blob identity of the release manifest.
+public_release.csv,manifestSHA256,SHA-256 digest of the full release manifest.
+public_release.csv,checkedUTC,UTC date of the public record and file check.
+tag_provenance.csv,file,Path or basename of the compared file.
+tag_provenance.csv,tag,SHA-256 in the public historical release.
+tag_provenance.csv,portal,SHA-256 in the archived earlier software supplement.
+tag_provenance.csv,identical,The two recorded digests agree.
+lock_coverage.csv,record,Historical record by local name.
+lock_coverage.csv,entries,Number of lines in the historical file manifest.
+lock_coverage.csv,direct,Entries checked as literal files in an offline review extraction.
+lock_coverage.csv,reconstructed,Entries checked by reconstituting identical bytes from existing data.
+lock_coverage.csv,inputDigestOnly,Absent count inputs with a recorded matching digest in the acquisition recipe.
+lock_coverage.csv,localRecordOnly,"Omitted local history, screening and curation artifacts represented only by their earlier digest."
+development_certificate.csv,studies,Number of earlier studies in the fixed-coefficient objective.
+development_certificate.csv,splits,Number of eligible historical splits in the check.
+development_certificate.csv,sampledOccurrences,Occurrences contributing to the weighted historical loss. Many rows are repeated.
+development_certificate.csv,hitTotalMismatches,Number of eligible splits for which reconstructed full-list event totals disagree with the archived totals.
+development_certificate.csv,gradInterceptLower,Lower bound for the derivative of the historical objective with respect to the intercept.
+development_certificate.csv,gradInterceptUpper,Upper bound for the derivative of the historical objective with respect to the intercept.
+development_certificate.csv,gradSlopeLower,Lower bound for the derivative with respect to the slope including the penalty.
+development_certificate.csv,gradSlopeUpper,Upper bound for the derivative with respect to the slope including the penalty.
+development_certificate.csv,marginLower,Lower bound on the smallest of p and 1 minus p over historical inputs.
+development_certificate.csv,weightedReciprocalUpper,Upper bound on the weighted mean reciprocal of p times (1 minus p).
+development_certificate.csv,adjustedSlopeMagnitudeUpper,Upper bound on the absolute slope gradient after subtracting the intercept gradient times mean z.
+development_certificate.csv,objectiveGapUpper,Certified upper bound for fixed loss minus its infimum on reconstructed historical inputs.
+development_certificate.csv,insideHistoricalCheck,True when the gradient upper norm is below the historical 1e-5 acceptance threshold.
+development_certificate.csv,hessian00,Downward-rounded first diagonal entry of the lower matrix in Note 2. Printed entries serve as a display only.
+development_certificate.csv,hessian01,Downward-rounded off-diagonal entry of the lower matrix. Use the script for exact arithmetic.
+development_certificate.csv,hessian11,"Downward-rounded second diagonal entry of the lower matrix, including the slope penalty curvature."
+development_certificate.csv,hessianDetLower,Positive lower bound on the determinant of the curvature lower matrix.
+development_certificate.csv,inverseNormGradientUpper,Upper bound for the historical gradient in the inverse lower-matrix norm.
+development_certificate.csv,inverseNormDesignUpper,Upper bound for the largest inverse lower-matrix norm of a clipped design vector.
+development_certificate.csv,localCondition,"True when four times the product of the two bounding norms is strictly below one, evaluated before display rounding."
+development_certificate.csv,probabilityShiftUpper,Uniform upper bound on the change in a mathematical forecast if the reconstructed historical objective were solved exactly at fixed inputs.
+development_certificate.csv,brierGainShiftUpper,Uniform upper bound on the possible change in own-mean Brier gain for the mathematical forecasts.
+development_numerical.csv,recoveredOccurrences,Number of historical scalar records read independently by base R.
+development_numerical.csv,weightedRate,"Historical event rate using equal study, within-study split and within-split occurrence weights."
+development_numerical.csv,weightedForecast,Historical mean prediction with the same weights as weightedRate.
+development_numerical.csv,gradIntercept,Floating-point intercept gradient at the original coefficients.
+development_numerical.csv,gradSlope,Floating-point slope gradient including the quadratic penalty.
+development_numerical.csv,gradientNorm,Euclidean norm of the two gradients.
+development_numerical.csv,lossValue,Mean logistic loss plus the historical penalty at the frozen coefficients.
+development_numerical.csv,feasibleDual,Dual lower bound evaluated in floating point at the adjusted probabilities.
+development_numerical.csv,directGap,"Floating-point lossValue minus feasibleDual, subject to rounding."
+development_numerical.csv,divergenceGap,"The same gap evaluated via relative entropy and a squared moment, without subtracting large objectives."
+development_numerical.csv,roundingAllowance,Absolute comparison tolerance for this R implementation only.
+development_numerical.csv,computedGradientMetric,Base-R norm of the gradient in the inverse numerical Hessian.
+development_numerical.csv,computedDesignMetric,Base-R maximum design norm in the inverse numerical Hessian over statistics between minus and plus twelve.
+development_numerical.csv,computedProbabilityLimit,Floating-point local sensitivity scale reported by the second implementation.
+platform_scores.csv,stage,"Historical skin source, skin assignments including the sensitivity series, or large-study procedure."
+platform_scores.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+platform_scores.csv,view,Within-study analysis. Mixed and diagnosis-specific views in GSE306437 overlap.
+platform_scores.csv,features,Discoveries for the source or large study or mapped rows for a transfer view.
+platform_scores.csv,eventCalls,Number of entries in the relevant original event arrays compared with the second platform. Includes overlapping assignments.
+platform_scores.csv,eventDiscrepancies,Number of corresponding binary outcomes with different labels.
+platform_scores.csv,maxForecastError,"Maximum absolute discrepancy in a reconstructed CalQL probability, over the relevant pilot sets."
+platform_scores.csv,aboveSourceTolerance,True for a historical probability difference at or above 5e-11.
+platform_scores.csv,gapOriginal,Windows mean split-minus-direct gap on the fixed list or first-assignment gain over the own mean on skin targets.
+platform_scores.csv,gapRerun,"Same quantity computed in the Linux check, retaining historical probabilities for transfer."
+platform_scores.csv,gapDifference,Absolute difference between gapOriginal and gapRerun.
+platform_scores.csv,directionMismatch,True when signs with tolerance 1e-14 differ. Empty discovery lists are assigned no direction.
+platform_scores.csv,aboveScoreTolerance,True for an absolute gap difference above 5e-12.
+platform_scores.csv,maxVoomError,Maximum absolute discrepancy in the voom comparator probability.
+platform_fits.csv,stage,Hist indicates archived skin. Main and bridge indicate fixed-discovery and original target assignments.
+platform_fits.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+platform_fits.csv,assays,Count of complete assays included in this optional platform comparison.
+platform_fits.csv,differentBytes,Number of fit binaries with a different SHA-256 digest from the Windows reference. This includes differences in continuous outputs.
+development_transfer.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+development_transfer.csv,mapped,Source discoveries with unambiguous name matches in the target.
+development_transfer.csv,panels,Number of full 12-pair target panels in a single assignment.
+development_transfer.csv,sourceValues,Number of stored historical source probabilities checked against mathematical logistic values.
+development_transfer.csv,calculationErrorUpper,Bound on the largest absolute difference between a stored double and the logistic value for its exact source inputs and fixed coefficients.
+development_transfer.csv,probabilityLimit,Bound on the change from the stored forecast to the mathematical forecast at an exact optimum of the reconstructed loss.
+development_transfer.csv,signedErrorUpper,Upper bound on first-assignment probability bias under that optimum at the fixed mapping.
+development_transfer.csv,ownGainLower,Lower bound on Brier gain over the mean of those same forecasts at that optimum.
+development_transfer.csv,historicalGainUpper,Upper bound for the Brier gain over the fixed historical rate at that optimum.
+development_transfer.csv,preservesUnderprediction,Upper bound on bias below minus 1e-14 for the same inputs and archived labels.
+development_transfer.csv,preservesOwnMeanAdvantage,Lower bound on gain above 1e-14 against the recomputed forecast mean.
+development_transfer.csv,preservesHistoricalLoss,Upper bound on gain below minus 1e-14 against the fixed historical rate.
+archive_downloads.csv,study,Earlier GEO or TCGA study used solely to check the historical coefficients.
+archive_downloads.csv,kind,Historical count matrix or sample description file.
+archive_downloads.csv,file,Path or basename of the compared file.
+archive_downloads.csv,sha256,SHA-256 of the verified historical file.
+archive_downloads.csv,freshCheck,A matching fresh download or reliance on an earlier verified cache. This field does not describe any external target or skin source.
+archive_downloads.csv,bytes,Number of bytes in the archived version.
+platform_native.csv,stage,"Hist denotes the historical skin assays, main the five large studies and bridge all six skin targets."
+platform_native.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+platform_native.csv,assay,QL denotes the edgeR quasi-likelihood assay. Voom is the supplementary comparison on available jobs.
+platform_native.csv,assays,Number of fit files evaluated for this method. Both methods may be present in one file.
+platform_native.csv,nativeCells,"All native gene-row occurrences before filtering, including fixed non-calls."
+platform_native.csv,enteredRows,Sum of rows entering the assay after filtering. Repeated rows and participants recur.
+platform_native.csv,referenceCalls,"Windows count of adjusted values at or below 0.05 across all jobs of this type, including pilot jobs."
+platform_native.csv,gainedCalls,Number of rows above 0.05 on Windows but at or below it on Linux.
+platform_native.csv,lostCalls,Number of rows at or below 0.05 on Windows but above it on Linux.
+platform_native.csv,differentCallSigns,Number with different effect signs among rows at or below 0.05 in both environments.
+platform_native.csv,discoverySize,Number retained in the single fixed QL discovery list after exclusions. Missing for non-discovery assays.
+platform_native.csv,discoveryMembership,Count of differing membership indicators in that fixed list by original gene position.
+platform_native.csv,discoverySign,Count of differing signs among shared members of the fixed discovery.
+platform_native.csv,maximumAdjustedError,Largest absolute difference in adjusted values across all native rows.
+platform_native.csv,maximumEffectError,Largest absolute difference in estimated log2 fold change across all native rows.
+platform_native.csv,maximumTestError,Largest absolute difference in signed square-root quasi-likelihood statistic or moderated t statistic.
+annotation_versions.csv,study,Numeric component of GEO Series accession. Add GSE unless a full archive label is shown.
+annotation_versions.csv,referenceSHA256,SHA-256 of the supplied compressed Homo_sapiens.gene_info.gz file.
+annotation_versions.csv,frozenReference,True for the retained V51 annotation and false for the later check using the public file retrieved on 27 December 2026.
+annotation_versions.csv,newestRowDate,Largest modification date inside the reference file in YYYYMMDD form. This is not a retrieval date.
+annotation_versions.csv,nativeRows,Rows in the deposited expression matrix before filtering.
+annotation_versions.csv,changedNames,Number of native positions at which the resolved name differs from the frozen annotation. The historical source uses its deposited row symbols.
+annotation_versions.csv,maskChanges,Number of altered indicators of membership in the 104-name exclusion list.
+annotation_versions.csv,frozenLinks,Number of source-position-to-target-row matches on the frozen list. Missing when no gene transfer was evaluated.
+annotation_versions.csv,computedLinks,Number of such one-to-one matches independently recovered using the indicated reference.
+annotation_versions.csv,missingLinks,Number of frozen source row and target row pairs missing under this reference.
+annotation_versions.csv,additionalLinks,Number of newly linked pairs compared with the frozen mapping.
+annotation_versions.csv,computedLabelSHA256,"Digest of all re-derived row symbols in original order, UTF-8 with LF after every record. Empty strings denote unresolved symbols."
+annotation_versions.csv,frozenLabelSHA256,Digest of the corresponding frozen symbol vector in the same serialization.
+earlier_counts.csv,study,Development study identified by GEO accession or TCGA project code.
+earlier_counts.csv,pairedCountCells,Number of integer entries in the paired development matrix. Both serializations and the original assignment files matched by SHA-256.
+earlier_counts.csv,countJobs,"Number of paired count fits in each run for this study, including both roles for 24 assignments before enforcing eligibility."
+earlier_counts.csv,differentFitSHA256,Number of historical fits with unequal binary result digests between two Windows runs with separately prepared environments.
+development_decimal.csv,decimalPrecision,Significant decimal digits in the direct evaluation. This numerical check does not generate the formal interval bound.
+development_decimal.csv,observations,Sampled gene occurrences with their historical split weights. These can repeat across splits.
+development_decimal.csv,gradIntercept,High-precision derivative with respect to the free intercept.
+development_decimal.csv,gradSlope,High-precision derivative including the quadratic penalty on the slope.
+development_decimal.csv,objective,Weighted Bernoulli loss plus slope penalty at the two archived coefficients.
+development_decimal.csv,dual,"Entropy objective for probabilities shifted by the weighted intercept gradient, less the dual penalty."
+development_decimal.csv,gap,"Direct difference of the two high-precision objective values, an upper bound on possible improvement apart from decimal rounding."
+development_decimal.csv,absoluteFeasibilityResidual,Absolute discrepancy from the intercept constraint after decimal evaluation.

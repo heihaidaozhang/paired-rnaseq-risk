@@ -1,0 +1,8 @@
+study,contrast,libraries,complete,eligible,missing_count,project,pmid,catalogue_only,prior_common,new_common,bioSamples,experiments
+177040,"Unstimulated monocytes, 6 h vs 3 h",1630,205,205,0,PRJNA736947,35205926|37277347,0,0,0,1630,1630
+137143,CD8 vs CD4 T cells,427,140,134,6,PRJNA564629,33374005,0,0,0,427,427
+193677,Ileum vs rectum,2490,464,457,7,PRJNA797175,36109152,0,0,0,2489,2489
+141221,"Adipose, CID2 vs CID1",1196,184,171,13,PRJNA592713,34415992,1,0,0,1196,1196
+116006,"Whole blood, week 12 vs baseline",468,135,135,0,PRJNA476781,30340504,1,0,0,468,468
+244679,"Psoriasis, lesional vs adjacent normal",48,24,24,0,PRJNA1024385,39233195,0,0,0,48,48
+283313,"Psoriasis, baseline lesional vs nonlesional",87,18,18,0,PRJNA1193084,40403838,0,0,0,87,87

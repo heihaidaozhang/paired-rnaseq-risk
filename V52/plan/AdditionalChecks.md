@@ -1,0 +1,8 @@
+# Secondary comparators and audit
+
+These analyses were designed after the two main results and the GSE306437 subgroup result, while the additional atopic evaluations were running. They have exploratory status for every study. Neither original criterion nor any forecast, assignment, mapping, or patient inclusion changes.
+
+1. For each historical pilot i, calculate for each mapped feature the arithmetic mean of that feature's same-direction replication indicator in the OTHER 13 historical panels. This uses outcomes from 156 historical paired participants in addition to the discovery, whereas each pilot only adds six. Report Brier score, rank and the contrast with the original pilot forecast, without suggesting equal training data or a target-trained comparison. Also average probabilities across the 14 source pilots to quantify the removable component of variation. Verify the squared-loss identity linking separate and averaged scoring to the across-pilot variance, with divisor 14.
+2. Evaluate the same source forecasts on the intersection of mapped supports from all six skin studies, keeping the native target assays untouched. No re-filtering or multiplicity changes. Report results in all 24 permutations, with the first identified. GSE306437 subgroups share the same participants.
+3. Recompute the algebra with exact rational arithmetic on fixed small examples. Cross-check assignments and selected QL fits with separate implementations. Report numerical differences.
+4. Report the time ordering and separations, including empirical historical controls, cross-study coverage, alternate coding of paired designs and any technical deviations. Treat precision derived from repeating assignments as Monte Carlo uncertainty for the fixed archives alone.

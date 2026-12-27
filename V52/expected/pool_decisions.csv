@@ -1,0 +1,3 @@
+study,design,assignments,perAssignment,sharedPanels,duplicatePanels,firstGain,atOrBelowFirst,fractionAtOrBelow,favorable,winProbability,negative,ties,historyWins,historyLosses,underestimate,overestimate,underForAllLabels,invalidRankPanels,mcLo,mcHi
+244679,sample,512,2,0,0,0.011795456803365245,381,0.744140625,512,1,0,0,0,512,512,0,512,0,0.99282104997374065,1
+283313,complete,18564,1,96,0,0.0033003582427220679,15210,0.81932773109243695,12210,0.6577246283128636,6354,0,0,18564,18564,0,18564,0,,

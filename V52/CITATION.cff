@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please credit the workflow and cite the original data producers. This entry describes the review version and supplies no public deposit identifier."
+type: software
+title: "Paired RNA-seq risk. External validation workflow"
+version: "52-review"
+authors:
+  - name: "Paired RNA-seq risk contributors"
+abstract: >-
+  Analysis code for testing a frozen replication forecast on independently
+  sourced transcriptome studies and comparing estimates of its error at a
+  fixed sample budget. Includes checks for empty lists, population reuse,
+  sensitivity to the allocation of participants and outcome-count constraints.
+keywords:
+  - paired RNA sequencing
+  - replication probability
+  - external validation
+  - risk estimation
+  - reproducibility
+license: MIT
+references:
+  - type: software
+    authors:
+      - name: "Paired RNA-seq risk contributors"
+    title: "Patient budgets and replication risk"
+    version: "v51.0.0"
+    date-released: "2026-12-19"
+    repository-code: "https://github.com/heihaidaozhang/paired-rnaseq-risk"
+    url: "https://github.com/heihaidaozhang/paired-rnaseq-risk/releases/tag/v51.0.0"
+    commit: "64181f86bdd7540975576c4b6e747354235be037"

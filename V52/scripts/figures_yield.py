@@ -1,0 +1,70 @@
+"""Mathematical Brier gain envelopes for the post hoc fixed-count example."""
+from figure_style import *
+from yield_diagnostic import limits,read as load_scores,TOL
+
+def chart():
+    x=read('yield_panels').query('study==141571 and draw==1 and benchmark=="own"')
+    F,S,ix,Y=load_scores("141571")
+    p=F[:,ix]
+    h=S[:,ix].mean(1)
+    v=(h.sum()-h)/13
+    m=len(ix)
+    high=limits(p,p.mean(1))[1]
+    hist=limits(p,v)[1]
+    assert m==4504 and len(x)==2 and np.allclose(high[x.events],x.upperLimit,rtol=0,atol=1e-12)
+    win=np.flatnonzero(high>TOL)
+    assert len(win)>0 and max(x.events)<min(win)
+    c=np.arange(m+1)
+    f=mk(5.46)
+    top(f,.008,.965,'A','When can the frozen gene forecasts beat a constant?')
+    dash(f,.109,.147,.898,cyan,1.)
+    tx(f,.16,.898,'Pilot mean',8.0)
+    dash(f,.362,.40,.898,rust,1.,'--')
+    tx(f,.417,.898,'Historical rate',8.0)
+    tx(f,.987,.898,'GSE141571   /   4,504 mapped genes',7.5,slate,True,'right')
+    a=f.add_axes([.105,.587,.87,.265])
+    a.set_xlim(0,m);a.set_ylim(-.080,.115)
+    frame(a,[0,1000,2000,3000,4000,m],[-.06,-.03,0,.03,.06,.09],'y')
+    a.axhline(0,color=ink,lw=.75)
+    a.fill_between(c,0,high,where=(high>TOL),color=pale,lw=0)
+    a.plot(c,hist,lw=1.,linestyle=(0,(3.8,2.5)),color=rust)
+    a.plot(c,high,lw=1.,color=cyan)
+    a.plot([win[0],win[-1]], [0,0],marker='o',ms=4.7,mec='white',mew=.55,ls='',color=cyan,zorder=5)
+    tx(a,win[0]+76,-.025,'256',7.8,cyan,True,'center')
+    tx(a,win[-1]-53,.025,'4,211',7.8,cyan,True,'center')
+    tx(a,1980,.035,'Positive gain possible against pilot mean',7.7,cyan,True,'center')
+    a.set_ylabel('Largest Brier gain')
+    a.set_xlabel('Replicated genes per panel')
+    rule(f,.012,.489,.97)
+    top(f,.008,.442,'B','Both observed counts fell below the minimum of 256')
+    a=f.add_axes([.105,.110,.432,.258])
+    frame(a,[0,100,200,300,400],[-.03,-.02,-.01,0,.01],'y')
+    a.set_xlim(0,400);a.set_ylim(-.035,.018)
+    a.axhline(0,color=ink,lw=.75)
+    a.axvline(win[0],color=grey,lw=.9,ls='--')
+    a.plot(c,high,lw=1.,color=cyan)
+    a.fill_between(c,0,high,where=(high>TOL),color=pale,lw=0)
+    tx(a,win[0]-10,.0116,'256',7.5,slate,True,'right')
+    a.set_ylabel('Gain vs pilot mean')
+    a.set_xlabel('Replicated genes per panel')
+    for t in x.itertuples():
+        a.plot([t.events,t.events],[t.observedGain,t.upperLimit],lw=1,color=violet)
+        a.plot(t.events,t.upperLimit,'o',mfc='white',ms=4.4,mec=cyan,mew=1.)
+        a.plot(t.events,t.observedGain,'o',ms=4.5,color=violet)
+        tx(a,t.events+13,t.observedGain,f'{t.events}',7.6,violet,True)
+    symbol(f,.605,.355,'o',violet,4.4)
+    tx(f,.621,.355,'Observed',7.4,ink)
+    symbol(f,.809,.355,'o',cyan,4.5,False)
+    tx(f,.825,.355,'Upper bound',7.4,ink)
+    for x0,label in [(.654,'Count'),(.808,'Observed'),(.984,'Upper bound')]:
+        tx(f,x0,.286,label,7.3,slate,True,'right')
+    rule(f,.59,.255,.397)
+    for i,t in enumerate(x.itertuples()):
+        y=.208-i*.065
+        tx(f,.654,y,str(t.events),7.8,ink,True,'right')
+        tx(f,.808,y,fo(t.observedGain,5),7.7,violet,True,'right')
+        tx(f,.984,y,fo(t.upperLimit,5),7.7,cyan,True,'right')
+    rule(f,.59,.106,.397)
+    tx(f,.59,.067,'Each point represents one 12-pair panel.',7.3,slate)
+    export(f,'Fig5_yield')
+if __name__=='__main__':chart()
