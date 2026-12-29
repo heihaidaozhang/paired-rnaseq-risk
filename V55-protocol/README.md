@@ -1,0 +1,1 @@
+V55 analysis plan and frozen inputs. Read plan/Protocol55.md, plan/Eligibility.md and plan/cohorts.csv. The legacy Exploratory.md describes the origin of the V54 candidate. Two base52 inputs are from v52.0.0. The complete replication package will be released separately.
