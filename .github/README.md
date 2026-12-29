@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V55 · External test of a frozen projection
+
+[Download the workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v55.0.0/V55-downloads/Paired_RNAseq_V55.zip) · [Run instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v55.0.0/V55) · [External scores](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/expected/summary.csv) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/RIGHTS.md)
+
+The frozen projection failed to improve both scores over all three controls in any of five first assignments. Two dermatitis studies and three transport studies contributed 110 eligible participants. See the [fixed plan](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v55-plan/V55-protocol) and [prediction hashes](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55-predictions/V55-protocol/PREDICTIONS.sha256). After extraction and dependency installation, use python run.py check for offline tables, python run.py theory for mathematical checks or python run.py full for the paired-count workflow.
+
 ## V54 · Six-patient information and forecast error
 
 [Download the workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v54.0.0/V54-downloads/Paired_RNAseq_V54.zip) · [Run instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v54.0.0/V54) · [External scores](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/expected/aggregate.csv) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/RIGHTS.md)

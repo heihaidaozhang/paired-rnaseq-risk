@@ -1,0 +1,25 @@
+# Atopic dermatitis biopsy cohorts
+
+Run `python skin/prepare.py` with the pinned Python and NumPy versions. The script accepts optional series numbers and checks `sources55.csv` before conversion and `expected55.sha256` after conversion. Cached raw files next to the script must match the recorded SHA-256 digests. If GEO metadata change, obtain the corresponding snapshot or audit the differences before versioning a new release. Only distribute this guide, the script and both manifests. Keep participant-level data and metadata local.
+
+Each binary contains little-endian signed 32-bit counts, one row per sample, in the original feature order. The first n rows are lesional, followed by n nonlesional rows in the same person order. Each .cfg gives the numeric accession, 1, n, feature count twice and 1. Each .npy holds native gene symbols aligned to those features, including duplicates. Use exact, unambiguous symbol matches on both sides of the frozen source panel. The script checks integer counts, nonnegativity, nonempty rows, distinct library fingerprints and explicit baseline pairing.
+
+## [GSE330551](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330551) · PRJNA1464594
+
+This GEO deposit contains a tralokinumab and placebo biopsy series and controls used for a multicohort study. The count header identifies LP0162-1325-BGZ. LP0162-1325 is [ECZTRA 1, NCT03131648](https://cdn.clinicaltrials.gov/large-docs/48/NCT03131648/Prot_000.pdf#page=120). Visit 3 and the paired 3 mm biopsy schedule agree with the [protocol](https://cdn.clinicaltrials.gov/large-docs/48/NCT03131648/Prot_000.pdf#page=82). This trial differs from [NCT04556461](https://clinicaltrials.gov/study/NCT04556461), the tralokinumab cohort retained from GSE277961.
+
+There are 57 baseline libraries from 38 participant keys at Visit 3/BL. Retain the 19 complete pairs in ascending numeric patient order. Each pair has a matching biopsy label and study arm. Fifteen pairs are labelled Gene, four Hist. The protocol distinguished biopsies intended for expression profiling and histology. GEO describes both groups as polyA RNA-seq on NextSeq 500 (GPL18573) and includes them in a single count file. The library description also mentions a miRNA kit and processing text mentions HTSeq. The deposited gene-level count file records featureCounts 1.6.4, exon and gene_id. We used that file without inferring identical upstream handling across biopsy labels.
+
+Link all 174 GEO libraries to 4,872 unique BAM columns and sum the 28 fragments per retained library. In the verified download, a standalone FRG1 label precedes a chromosome 4 row missing its label. The reader joins only these two physical lines, verifies that the repair occurs once and retains all 33,121 features. The source panel has 4,881 unambiguous matches out of 5,141. The series was screened previously and withheld from earlier outcome evaluation because the relationship to other tralokinumab trials was unclear.
+
+## [GSE193309](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193309) · PRJNA795775
+
+The [Gentofte AD study](https://doi.org/10.1016/j.jid.2022.10.004) used repeated 1.5 mm minipunch biopsies in mild-to-moderate atopic dermatitis and controls. The raw count table includes 339 libraries on NovaSeq 6000 (GPL24676). The depositors filtered genes using a study-wide mean count above 10, which involves later visits and controls. Reconstructing a baseline-only filter from this deposit is infeasible. The normalized companion table is unused.
+
+Among 29 AD participant keys with visit 01 data, 27 provide both lesion and nonlesion biopsies. Choose one pair per subject in lexicographic subject order. Prefer a common anatomical region and break ties by ascending lesion title followed by nonlesion title. There are 24 common-region matches and three pairs selected by title alone. The unnormalized matrix contains 18,304 gene labels and gives 4,445 unambiguous matches out of 5,141 source features. Earlier work had catalogued the metadata.
+
+## Provenance checks
+
+The studies share a connection to LEO Pharma. GENAD was a Danish longitudinal case-control study. [ECZTRA 1 recruitment](https://www.clinicaltrialsregister.eu/ctr-search/trial/2016-004200-65/results) covered Germany, France, Spain, the United States and Japan. The studies have different designs and biopsy protocols. Public identifiers (GSM, SAMN, SRX, PRJNA) from the two deposits had no direct intersection with each other or those available for GSE154200, GSE244679, GSE283313, GSE306437, GSE137430, GSE141571, GSE65832, GSE121212, GSE197056, GSE157194, GSE268958, GSE277961, GSE151243, GSE155176 or GSE311770. This audit supports study-level separation. Public identifiers cannot rule out individual re-enrollment.
+
+Examples of screen exclusions include GSE330075 (no patient pairing in either supplementary metadata table), GSE287022 (cutaneous adipose tissue), GSE212836 (lesions and healthy controls), GSE331382 (baseline lesion and later previously lesional samples), GSE184509 (patch challenge and sorted cells), GSE332623 (blood cells), GSE63979 (only seven psoriatic biopsies), and GSE283265 (11 patients).

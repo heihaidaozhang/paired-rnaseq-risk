@@ -1,0 +1,1 @@
+The MIT license in LICENSE covers original project code only. GEO deposits, the NCBI Gene annotation and dependencies remain under their source terms. No raw RNA-seq matrices or patient records are redistributed in this package. Aggregate tables are publicly posted for verification. No further dedication of rights is made for the new V55 results.

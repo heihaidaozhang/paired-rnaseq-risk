@@ -1,0 +1,25 @@
+# Independent audit of the rank and common-mass result
+
+Scope covers the decision arguments in atg55.tex and numerical examples in check.py. All examples are synthetic. The checks concern ordinary rank and Bayes decisions. They do not establish historical priority or assess prediction on patient data.
+
+## Findings
+
+The optimum and existence criterion are correct for a fixed scalar loss, a fixed prior with positive masses, no separate channel randomness at decoding, and arbitrary finite output alphabet. Specify the quantifier as “The infimum is attained by at least one strictly positive channel if and only if some optimal partition with at most r groups admits a choice of actions all optimal under the marginal law.” An individual channel needs its own equality test.
+
+1. The retained columns in the reweighting argument are those of an **optimal vertex**. Every nonzero column supplies its own upper bound on its weight. Dependent columns of positive weight would permit a nontrivial two-sided perturbation. Choosing the cheapest retained action for each row then needs at most rank(K) labels. This argument applies to the residual with its decoder held fixed, which matters for necessity under positivity.
+2. Write m for the vector of column minima and α for its sum. For α<1 the residual R=(K−1mᵀ)/(1−α) has zero coefficient and **equal rank**. Both stochastic matrices contain 1 in their column spaces. Each matrix is therefore in the column span of the other. Rank one is equivalent to identical rows and to α=1. For α=0 a finite strictly positive channel is impossible. At α=1 identical strictly positive rows always attain D₁.
+3. Let B(K) be optimal excess. For a fixed decoder, splitting the common row from the residual gives B(K) ≥ αD₁+(1−α)B(R) ≥ αD₁+(1−α)Dᵣ after minimization. At 0<α<1 a given channel achieves the final lower bound precisely if it has a decoder optimal on the common part and on R, with B(R)=Dᵣ. Every column of a positive channel has common mass, so each action must be marginally optimal. Applying step 1 to R yields the stated partition. Conversely, one can split a one-group optimum into two nonempty groups using its original action when |X|≥2. Uniformly redrawing a group label with probability α attains equality for a qualifying partition. For a general optimal partition, the noisy erasure approximation in the manuscript has coefficient δ+(1−δ)ε=α. Its risk with the fixed erasure decoder converges to the bound by linearity. The explicit erasure symbol can require an additional output beyond r.
+4. For tied reporting, the marginal optimum is unique. If D₁>0, some row strictly prefers its own optimum to the marginal one. Isolating that row improves on the constant action and D₂<D₁. Thus strict positivity at 0<α<1 and r≥2 permits attainment exactly when D₁=0. With separate reporting, a nonunique marginal median can permit attainment even if D₂<D₁.
+5. Decreasing common mass along a fixed residual weakly improves the optimum. For 0≤b<a<1 let Kₛ=(1−s)R+s1vᵀ with v a probability vector and R having zero common mass. Then Kₐ is Kᵦ followed by an independent redraw from v with probability (a−b)/(1−b). The bound in step 3 applied to this mixture is strict relative to B(Kᵦ) whenever B(Kᵦ)<D₁. Nonconstant rows alone do not guarantee strict improvement. If R has inactive columns they can be discarded at s=0. The endpoint need not remain strictly positive.
+
+## Counterexample to universal attainment
+
+Use four equiprobable observations with types A,A,B,B. Given A the panel fraction is 1/4 with probability 2/3 and 1 otherwise. Given B its law is reflected about 1/2. Place the successes uniformly among four coordinates. Every coordinate has mean 1/2 in either type. Under separate reporting at unit weight, D₁=1/12 and D₂=0. For p=(3,1)/4 and q=(1,3)/4, the channels with rows (p,p,q,q) and (p,q,p,q) both have rank two, all entries positive and α=1/2. The first achieves 1/24, the second gives 1/12 because neither output conveys the type. Removing the common part from the second channel leaves its excess unchanged.
+
+## Reproduction
+
+Run Python 3.9 or later with assertions enabled using `python atg_review.py`. The script only reads the companion rank_checks.csv. It imports no study code.
+
+- Subset dynamic programming on exact rational action grids verifies all 12 partition values and 10 feasible overlap-quarter entries. The two rank-one overlap entries are infeasible.
+- All 3,375 three-by-three stochastic matrices with entries on the quarter grid were checked independently using triangle area for rank. Of 3,360 nonconstant matrices, 2,364 had an interior coefficient and 24 were strictly positive. The bounds were checked with a nonuniform prior for a scalar binary target in both reporting modes.
+- The four-input counterexample above is verified by direct enumeration of all five possible panel fractions.

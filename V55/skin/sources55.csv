@@ -1,0 +1,7 @@
+study,type,name,url,bytes,sha256
+330551,series,S330551.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330551&targ=self&form=text&view=full,9765,ba91418ab9c42d2d7878e4125ea95f727ade1e653e4aeadec62282c8a7ea1402
+330551,samples,I330551.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330551&targ=gsm&form=text&view=full,410857,5e49c284154c30b4df1311c212fd1792f028073ad0809e4e35b2de8da0894272
+330551,counts,GSE330551_counts.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330551/suppl/GSE330551_counts.txt.gz,75182819,3466e419afd1cf934f60bb8a44fe11484272b5f94be29fc6114f8fb3f34d6ed1
+193309,series,S193309.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193309&targ=self&form=text&view=full,13743,00d0b1024494ebdd9d00e15d46e18415975a9eb643613eb9dadb462bd2ea66e0
+193309,samples,I193309.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193309&targ=gsm&form=text&view=full,874236,bfd2b9fece663659d94cf7989edf29cc5f7fa1ae48a73f080b48c6ecca9ddda3
+193309,counts,GSE193309_count_matrix.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193309/suppl/GSE193309_count_matrix.csv.gz,9563761,f69dd792fd83869f13df04e6e2d1d4a55230e42ec79ad4610d6f81159c3a1311

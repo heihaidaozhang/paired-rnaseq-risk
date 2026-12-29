@@ -1,0 +1,17 @@
+group,draws,n,need,pass_count,macro,majority,joint_fraction
+all,1,5,4,0,False,0,0
+original,1,2,2,0,False,0,0
+transport,1,3,2,0,False,0,0
+omit330551,1,4,3,0,False,0,0
+omit193309,1,4,3,0,False,0,0
+omit151243,1,4,3,0,False,0,0
+omit155176,1,4,3,0,False,0,0
+omit311770,1,4,3,0,False,0,0
+all,24,5,4,0,False,0,0.025
+original,24,2,2,0,False,0,0.0625
+transport,24,3,2,0,False,0,0
+omit330551,24,4,3,0,False,0,0
+omit193309,24,4,3,0,False,0,0.03125
+omit151243,24,4,3,0,False,0,0.03125
+omit155176,24,4,3,0,False,0,0.03125
+omit311770,24,4,3,0,False,0,0.03125
