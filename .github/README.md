@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V54 · Six-patient information and forecast error
+
+[Download the workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v54.0.0/V54-downloads/Paired_RNAseq_V54.zip) · [Run instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v54.0.0/V54) · [External scores](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/expected/aggregate.csv) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v54.0.0/V54/RIGHTS.md)
+
+Three external studies compared forecasts for 12 people after observing six other participants. The prespecified interaction model failed the two-control test in all three first assignments. A simpler gene-level rule improved both average scores over source-only prediction across overlapping assignments. A separate experiment evaluates how much a diagnosis count can reveal in a known finite archive. Run the offline checks with python run.py check or reconstruct the analysis with python run.py full after installing the listed dependencies.
+
 ## V53 · Calibration across skin diseases
 
 [Download the analysis package](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v53.0.0/V53-downloads/Paired_RNAseq_V53.zip) · [Instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/README.md) · [12 result tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v53.0.0/V53/expected/) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v53.0.0/V53/RIGHTS.md)

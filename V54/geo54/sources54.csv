@@ -1,0 +1,13 @@
+study,type,name,url,bytes,sha256
+197056,series,S197056.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197056&targ=self&form=text&view=full,5865,ccb7d96dd5f582ca8660d08e04bcfe54a4b802bfbba851accf0c3ae93017d4cc
+197056,samples,I197056.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197056&targ=gsm&form=text&view=full,309491,cb744d4cda95e3bf10cf29d5bfb64b0de1ec5271f6b76bf630dd5104fcc18b2c
+197056,counts,GSE197056_counts.matrix.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE197nnn/GSE197056/suppl/GSE197056_counts.matrix.gz,8293183,e9daefdcd67a6df073c88c176f592b9ba7a8e20fa37055b9dd92f3b0b4f6727f
+277961,series,S277961.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277961&targ=self&form=text&view=full,7690,a772d0bd73b86dade722f3647f9740db2a7b5f6029668d1d431efa720178277f
+277961,samples,I277961.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277961&targ=gsm&form=text&view=full,354629,65bc45d6ff239aee03f06ae8ec425fc72b4b4fbbd499f72f6c3ae7e8fbc2c449
+277961,counts,GSE277961_counts.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE277nnn/GSE277961/suppl/GSE277961_counts.csv.gz,6822902,f6e046c19f5b9d6f540af4f547943ca39d7119f3765d9f5a248a6a9f0b7cba00
+157194,series,S157194.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194&targ=self&form=text&view=full,7898,fce7bfd6687667b8f383178823a9d25c2f9d9f3782342949a23ef5abb5e9ba0b
+157194,samples,I157194.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157194&targ=gsm&form=text&view=full,473089,9744902b8908286feba83a026ed35ee32e746775795a8512bd11f1caff88c012
+157194,counts,GSE157194_Raw_gene_counts_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157194/suppl/GSE157194_Raw_gene_counts_matrix.txt.gz,6296153,288bb917af0c54fd7d177b02ef5b109b6c0da3819fa5aff731c310e5c5075369
+268958,series,S268958.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268958&targ=self&form=text&view=full,8052,eac01f22dc112b984060066d33c66eeb867663c4a857a314458a3fb89b9279bf
+268958,samples,I268958.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268958&targ=gsm&form=text&view=full,434709,799185d2516bdf1c33a94bc81bb3e602b5141610c2e51f20c9c82d33e0167584
+268958,counts,GSE268958_raw_counts.tsv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE268nnn/GSE268958/suppl/GSE268958_raw_counts.tsv.gz,6551860,458ee45ae67ffae0e8afe5c8c78f1ee228892af4c7a8e4e0b3336b3cddca803a
