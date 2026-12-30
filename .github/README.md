@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V61 · Does the result depend on patient allocation?
+
+[Workflow ZIP](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v61.0.0/V61-downloads/Paired_RNAseq_V61.zip) · [Reproduction and search](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v61.0.0/V61) · [Prospective design](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60-plan/V60-protocol)
+
+Recombine the archived allocations, check simultaneous gains and bound the effect of dependence. The separate new-cohort evaluation remains open. Software tests use generated counts.
+
 ## V60 · Which gains survive a change of study?
 
 [Workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v60.0.0/V60-downloads/Paired_RNAseq_V60.zip) · [Analysis and limitations](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60.0.0/V60) · [Frozen plan](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60-plan/V60-protocol) · [Software](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60.0.0/V60/toolkit)

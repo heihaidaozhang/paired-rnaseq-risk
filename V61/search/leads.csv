@@ -1,0 +1,21 @@
+record,review,source
+GSE166866,Peripheral blood and IPEX. No psoriasis skin cohort.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166866
+GSE200146,Tumour and immune cell reprogramming. Wrong tissue contrast.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200146
+GSE231691,Whole blood in systemic sclerosis with interstitial lung disease.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231691
+GSE231693,Interstitial lung disease. Wrong condition.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE231693
+GSE47774,Sequencing quality consortium reference experiment.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE47774
+GSE49711,Neuroblastoma cohort.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49711
+GSE62564,Platform comparison. No evidence for paired psoriasis samples.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62564
+GSE173590,Coronavirus infection study.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173590
+GSE148829,Coronavirus receptor analysis.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148829
+GSE132195,Already evaluated in V59. Treated skin.,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132195
+MED34343561,Potential request only. Michigan etanercept cohort recruited 46 people with paired sites at baseline and longitudinal RNA-seq. No available integer matrix with validated subject map and therapy washout verified. Must check for overlap with other cohorts.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9451046/
+MED41424381,FRONTIER. Only 25 participants consented to skin biopsy sampling. Insufficient for full design. No eligible reduced data verified.,https://doi.org/10.1172/jci.insight.193563
+MED41381642,KNOCKOUT. Two arms of ten participants. Too few pairs.,https://doi.org/10.1038/s41467-025-67475-0
+MED42392458,Taiwanese cohort. Eleven psoriasis participants with biopsy profiling. Larger group used for serum.,https://doi.org/10.1016/j.jaad.2026.06.131
+MED26251673,Paired RNA-seq in 14 participants. Too few pairs.,https://doi.org/10.1186/s13073-015-0208-5
+MED34687214,Bimekizumab trial. Probe-level transcriptomic analysis. Eligible integer RNA-seq unavailable.,https://doi.org/10.1111/bjd.20827
+STRIDE,Paired baseline biopsies in a subset. Number of usable pairs and downloadable integer data not established.,https://www.alumis.com/file.cfm/18/docs/esk-001_acr2024_poster_rna-seq_stride_vf.pdf
+GEND000332,Chinese Gene Expression Nebulas mirror of GSE54456. Case-control data do not establish within-patient lesional and nonlesional pairs.,https://ngdc.cncb.ac.cn/gen/dataset/accession/GEND000332
+PRJNA301173,Lesion before and after treatment with healthy controls. Required baseline pairing not established.,https://ngdc.cncb.ac.cn/gen/project/accession/PRJNA301173
+PRJNA481993,Conventional and atypical psoriatic samples with healthy controls. Too few cases.,https://ngdc.cncb.ac.cn/gen/project/accession/PRJNA481993

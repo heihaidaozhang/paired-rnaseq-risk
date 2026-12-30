@@ -1,0 +1,17 @@
+{
+  "project": "PRJNA1291610",
+  "article_doi": "10.3390/ijms26178118",
+  "counts_distinct": {
+    "run_accession": 70,
+    "sample_accession": 70,
+    "experiment_accession": 70,
+    "experiment_title": 70,
+    "sample_title": 1
+  },
+  "supplement_members": [
+    "ijms-3699765-supplementary.pdf"
+  ],
+  "supplement_sha256": "53ca6d1c5e090cdad419b6a9d2d270f3bda1c68cea3b54e8f9d2d11e469b62eb",
+  "xml_sha256": "0765be7aea4d6ca4a515a59fbe66c5bc3b7643e0002dfbe9ffb89e97096e710a",
+  "run_list_sha256_sorted": "ce257f9d206822164c496d2f58c592e458920c938a959ba623f4d7b3f9f0c801"
+}
