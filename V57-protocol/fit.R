@@ -1,0 +1,42 @@
+# Same patient-paired differential expression endpoint as upstream. Save per-gene p, effect, q, inclusion.
+.libPaths("lib")
+suppressPackageStartupMessages(library(edgeR))
+stopifnot(packageVersion("edgeR")=="4.4.1",packageVersion("limma")=="3.62.1")
+a=commandArgs(TRUE)
+base=a[1];path=a[2];src=a[3];e=a[4]
+file=function(x)file.path(path,paste0(e,x))
+cfg=scan(file(".cfg"),what="",quiet=TRUE)
+n=as.integer(cfg[3]);d=as.integer(cfg[4])
+X=matrix(readBin(file(".bin"),integer(),n=2*n*d),nrow=d)
+stopifnot(ncol(X)==2*n)
+mask=scan(file.path(src,paste0("exclude",e,".txt")),quiet=TRUE)
+ix=as.matrix(read.table(file.path(base,paste0(e,".txt")),header=FALSE))
+stopifnot(ncol(ix)==18)
+one=function(i){
+    m=length(i);stopifnot(m%in%c(6,12),length(unique(i))==m,min(i)>=1,max(i)<=n)
+    z=X[,c(i,n+i)];z[mask,]=0
+    keep=rowSums(cpm(z)>=1)>=m
+    patient=factor(rep(seq_len(m),2));contrast=rep(1:0,each=m)
+    design=model.matrix(~patient+contrast)
+    y=calcNormFactors(DGEList(z[keep,,drop=FALSE]),method="TMM")
+    q=glmQLFTest(glmQLFit(y,design,legacy=FALSE),coef=m+1)$table
+    v=voom(y,design,plot=FALSE);lm=eBayes(lmFit(v,design))
+    pv=lm$p.value[,m+1]
+    mat=matrix(0,d,7);mat[,c(2,4,5,7)]=1
+    mat[keep,]=cbind(1,q$PValue,q$logFC,p.adjust(q$PValue,'BH'),pv,lm$coefficients[,m+1],p.adjust(pv,'BH'))
+    stopifnot(all(is.finite(mat)))
+    mat
+}
+for(j in seq_len(nrow(ix))){
+    nm=file.path(base,paste0(e,'_',j,'.bin'))
+    stopifnot(!file.exists(nm))
+    x=ix[j,7:18]
+    res=lapply(list(x[1:6],x[7:12],x),one)
+    keep=Reduce('&',lapply(res,function(z)z[,1]>0))
+    for(h in 1:3){
+       qp=rep(1,d);qp[keep]=p.adjust(res[[h]][keep,2],"BH")
+       res[[h]]=cbind(res[[h]],qp)
+    }
+    writeBin(unlist(lapply(res,as.double)),nm)
+    cat(e,j,length(x),sum(keep),format(Sys.time()),"\n");flush(stdout())
+}
