@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V59 · Does an extra patient panel improve model choice?
+
+[Complete study workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v59.0.0/V59-downloads/Paired_RNAseq_V59.zip) · [PairGuide CLI](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v59.0.0/V59/toolkit) · [Results](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v59.0.0/V59/expected) · [CC0 tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v59.0.0/V59/CC0_TABLES.csv)
+
+The study compares adding six or twelve patients for model selection with decisions using the same auxiliary data alone. The prespecified six-person strategy did not improve both errors in PSORT-D. Read the [design and limitations](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v59.0.0/V59). The general-purpose CLI takes paired counts and user-supplied forecasts and includes synthetic data and tests.
+
 ## V58 · Choosing replication forecasts for a planned validation size
 
 [Download workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v58.0.0/V58-downloads/Paired_RNAseq_V58.zip) · [Guide](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v58.0.0/V58) · [Results](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v58.0.0/V58/expected) · [CC0 tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v58.0.0/V58/CC0_TABLES.csv)

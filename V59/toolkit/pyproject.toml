@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paired-rnaseq-pairguide"
+version = "0.1.0"
+description = "Conditional comparisons of replication forecasts on paired RNA-seq panels"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.26.4", "scipy>=1.11.4"]
+
+[project.scripts]
+pairguide = "pairguide.__main__:main"
+
+[tool.setuptools]
+packages = ["pairguide"]
+
+[tool.setuptools.package-data]
+pairguide = ["paired.R"]
+

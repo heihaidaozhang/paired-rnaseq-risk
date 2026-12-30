@@ -1,0 +1,14 @@
+{
+  "seed": 590127,
+  "guide_laws": 15625,
+  "sign_rules_checked": 250000,
+  "chord_equalities": 1800,
+  "moment_equalities": 925,
+  "selection_gate_checks": 7776,
+  "interval_boxes": 50625,
+  "feasible_boxes": 27351,
+  "aggregate_strictly_better": 3780,
+  "continuous_games": 140,
+  "max_LP_error": 6.245004513516506e-17,
+  "calibration_and_margin_checks": 240
+}

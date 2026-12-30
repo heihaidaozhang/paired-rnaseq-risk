@@ -1,0 +1,11 @@
+# PSORT-D baseline input
+
+[Rider et al.](https://doi.org/10.1038/s43856-025-01325-4) enrolled patients with plaque psoriasis at six UK centres. Of 89 participants in the PSORT discovery group, 82 provided skin biopsies, 41 in each treatment group. The study made processed counts available for replication and further analysis through [ArrayExpress E-MTAB-14509](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-14509). Download the count table and sample descriptors directly from the archive. The raw reads and detailed clinical data have separate access restrictions.
+
+All 400 columns in Skin_raw_counts_d.txt correspond uniquely to annotated skin samples. Use the 82 lesional and 82 nonlesional samples at week zero. Exclude 82 week-one and 154 week-twelve specimens. Pair on the explicit individual field and assign tissue using the annotated organism part. In one pair the numeric suffixes run counter to the majority pattern. The metadata determine orientation. The discovery and replication groups have disjoint participant IDs (82 and 57) and assay names. Both belong to the same PSORT study. Skin samples used HiSeq 3000 in PSORT-D and NovaSeq 6000 in PSORT-R.
+
+The source protocol describes kallisto estimates aggregated with tximport. The input contains fractional gene counts with no transcript-level offsets. It is a separate assessment of estimated counts. The discovery table has 34,947 unique feature identifiers. An independent pandas implementation reproduced every retained value and gene label. The complete 157,791,304-byte file agreed with the previously retrieved header and 12 partial ranges covering 48,739,400 bytes.
+
+## Reproduction
+
+Set V55 to the absolute path of the extracted V55 archive including base52. With Python 3.11, NumPy and pandas, run `python -B psoriasis/prepare.py 145091` from the V59 root. The code checks source and output hashes in sources.csv and inputs.sha256. The local code 145091 identifies PSORT-D. The .bin file stores little-endian binary64 counts, first lesions in ascending numeric participant order and then matched nonlesional biopsies in identical order. The .npy file contains gene symbols in source row order, with empty labels for unmapped rows. The exclusion file contains 104 one-based row indices from the frozen annotation rule. No outcome fit or score enters this import.

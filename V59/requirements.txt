@@ -1,0 +1,5 @@
+# CPython 3.11 (64-bit). The first three packages suffice for scoring.
+numpy==1.26.4
+pandas==1.5.3
+scipy==1.11.4
+matplotlib==3.8.4

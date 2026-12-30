@@ -1,0 +1,9 @@
+loss,rule,n,changed,max_delta
+brier,ProxyBlindFit,61,0,0
+brier,ProxyMedian,61,0,0
+brier,ProxyQL,61,0,0
+brier,ProxyQLPlus,61,0,0
+mae,ProxyBlindFit,61,0,0.0013152767632
+mae,ProxyMedian,61,0,0.0009174335407
+mae,ProxyQL,61,0,0.0020390403349
+mae,ProxyQLPlus,61,0,0.0013688079288
