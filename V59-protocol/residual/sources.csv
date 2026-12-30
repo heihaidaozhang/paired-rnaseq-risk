@@ -1,0 +1,5 @@
+codes,name,url,bytes,sha256
+132195,S132195.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132195&targ=self&form=text&view=full,4513,70f11c456efcdc977ee85f729f82cdc21ab5fef408485b4494f78a4345e1474d
+132195,I132195.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132195&targ=gsm&form=text&view=full,194443,f9c6e807aa795f11ed7ba8690b2c7fd288c841e51c0fd819f6e8bdbe291e8e5a
+132195,NCBI132195.gz,https://www.ncbi.nlm.nih.gov/geo/download/?format=file&type=rnaseq_counts&file=GSE132195_raw_counts_GRCh38.p13_NCBI.tsv.gz&acc=GSE132195,4199482,f9234dba7b3c0160201354b1bc9ec31cde0aa11b11483e43d4f6aca921de7689
+132195,Human.GRCh38.p13.annot.tsv.gz,https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/annot/Human.GRCh38.p13.annot.tsv.gz,4417321,a0b6ff49b0851334c709edbd52ae9c80ae998d66d9a30185de364ffb4a59efea
