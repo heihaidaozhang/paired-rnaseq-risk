@@ -1,0 +1,43 @@
+.libPaths("lib")
+suppressPackageStartupMessages(library(edgeR))
+stopifnot(packageVersion("edgeR")=="4.4.1",packageVersion("limma")=="3.62.1")
+job=read.delim(commandArgs(TRUE)[1],colClasses="character",check.names=FALSE)
+if(any(job$mode=="ds")){
+  suppressPackageStartupMessages(library(DESeq2))
+  stopifnot(packageVersion("DESeq2")=="1.48.1")
+}
+for(study in unique(job$study)){
+  a=job[job$study==study,,drop=FALSE]
+  path=a$path[1]
+  cfg=scan(file.path(path,paste0(study,".cfg")),what="",quiet=TRUE)
+  n=as.integer(cfg[3]);d=as.integer(cfg[4])
+  X=matrix(readBin(file.path(path,paste0(study,".bin")),integer(),n=2*n*d),nrow=d)
+  mask=scan(a$mask[1],quiet=TRUE)
+  stopifnot(ncol(X)==2*n)
+  for(j in seq_len(nrow(a))){
+    i=as.integer(strsplit(a$ids[j],",")[[1]]);m=length(i)
+    stopifnot(length(unique(i))==m,min(i)>0,max(i)<=n)
+    z=X[,c(i,i+n)];z[mask,]=0L
+    keep=rowSums(cpm(z)>=1)>=m
+    patient=factor(rep(seq_len(m),2));contrast=rep(1:0,each=m)
+    design=model.matrix(~patient+contrast)
+    raw=z[keep,,drop=FALSE]
+    if(a$mode[j]=="ds"){
+      set.seed(51001)
+      obj=DESeqDataSetFromMatrix(raw,data.frame(patient=patient,contrast=factor(contrast)),~patient+contrast)
+      model=DESeq(obj,quiet=TRUE,minReplicatesForReplace=Inf)
+      r=results(model,contrast=c("contrast","1","0"),cooksCutoff=FALSE,independentFiltering=FALSE)
+      ans=matrix(0,d,1);ans[keep,1]=r$stat;ans[!is.finite(ans)]=0
+    }else{
+      y=calcNormFactors(DGEList(raw),method="TMM")
+      q=glmQLFTest(glmQLFit(y,design,legacy=FALSE),coef=m+1)$table
+      v=voom(y,design,plot=FALSE);lm=eBayes(lmFit(v,design))
+      ans=matrix(0,d,6);ans[,c(1,3)]=1
+      ans[keep,]=cbind(p.adjust(q$PValue,"BH"),q$logFC,p.adjust(lm$p.value[,m+1],"BH"),lm$coefficients[,m+1],sign(q$logFC)*sqrt(pmax(q$F,0)),lm$t[,m+1])
+    }
+    stopifnot(all(is.finite(ans)))
+    dest=a$out[j]
+    writeBin(as.double(ans),paste0(dest,".part"));stopifnot(file.rename(paste0(dest,".part"),dest))
+    cat(dest,format(Sys.time()),"\n");flush(stdout())
+  }
+}

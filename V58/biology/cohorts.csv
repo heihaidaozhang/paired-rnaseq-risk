@@ -1,0 +1,13 @@
+study,condition,comparator,clinical_context,series_platforms,quantification_used,limitation
+197056,Psoriasis,Nonlesional,Residual plaques after ustekinumab at ARROW baseline,GPL24676,Deposited STAR and featureCounts,Prior exposure at baseline
+268958,Psoriasis,Nonlesional,Japanese brodalumab study at baseline,GPL24676,Deposited STAR and featureCounts,Combined lanes
+157194,Atopic dermatitis,Nonlesional,TREATgermany before systemic therapy,GPL21290,Deposited TopHat2 and HTSeq,Multiple registry centres
+330551,Atopic dermatitis,Nonlesional,Visit 3 baseline in tralokinumab trial,GPL18573,Deposited matrix header lists featureCounts while sample metadata mention HTSeq,15 Gene and 4 Hist biopsy labels
+193309,Atopic dermatitis,Nonlesional,Visit 01 minipunch biopsies,GPL24676,Deposited HISAT2 and GENCODE v37,Filtering used study-wide counts including later visits and controls
+311770,Vitiligo,Clinically healthy,Paired 1 mm biopsies,GPL34295,Deposited STAR and integer RSEM counts after UMI processing,Separate perilesional samples excluded
+151243,Hidradenitis suppurativa,Perilesional,Lesion versus nearby skin,GPL21290,Deposited STAR GRCh38,Local inflammation possible on both sides
+155176,Hidradenitis suppurativa,Nonlesional,13 pre-TNF inhibitor and 7 labelled naive,GPL11154,Deposited integer kallisto estimates GRCh37,Treatment category and batch matched within each pair
+249027,Hidradenitis suppurativa,Uninvolved skin 10 cm away,Nodule edge and control in axilla or groin after 4-week systemic and 2-week topical washout,GPL24676,Deposited Subread GRCh38.p14,3 mm punches
+213761,Hidradenitis suppurativa,Nonlesional,Visit 1 before adalimumab,GPL20301,NCBI harmonized counts GRCh38.p13,Week 12 and incomplete pairs excluded
+147704,Kaposi sarcoma,Matched control skin,Endemic and epidemic disease,GPL18573|GPL16791,NCBI harmonized counts GRCh38.p13,Platform and batch matched within each pair
+300278,Melanocytic naevi,Microdissected adjacent skin,One excision per donor prefix,GPL24676,Deposited STAR and featureCounts GRCh37,24 inferred groups from 32 lesions

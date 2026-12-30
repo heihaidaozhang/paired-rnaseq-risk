@@ -1,0 +1,6 @@
+codes,name,url,bytes,sha256
+287022,S287022.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE287022&targ=self&form=text&view=full,11830,e45f626a01a4d655bcf511db7b599a032a805b66477f902a03c3f9379c341a38
+287022,I287022.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE287022&targ=gsm&form=text&view=full,697742,1621775f7ba2fba71671426c1c95de45a8dbdbbcce8e603bfc561e32f78da6e4
+287022,GSE287022_raw_counts_per_gene.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE287nnn/GSE287022/suppl/GSE287022_raw_counts_per_gene.csv.gz,10683528,55daf8e32847284ee8e7f335267ef441a0a49fce51b1e0dc8a94416115bfd0cf
+145091 145092,mtab.tsv,https://www.ebi.ac.uk/biostudies/files/E-MTAB-14509/E-MTAB-14509.sdrf.txt,482996,16844a57c32cdfc097646d79d693e3003d924e8737cc75eaa266f67edf773b09
+145092,Skin_raw_counts_r.txt,https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/509/E-MTAB-14509/Files/Skin_raw_counts_r.txt,122854502,94313b646584f8095703375d8f58d136e9b453b5e6575ccf483431d0a64cf61e

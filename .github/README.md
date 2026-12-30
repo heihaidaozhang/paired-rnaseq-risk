@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V58 · Choosing replication forecasts for a planned validation size
+
+[Download workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v58.0.0/V58-downloads/Paired_RNAseq_V58.zip) · [Guide](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v58.0.0/V58) · [Results](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v58.0.0/V58/expected) · [CC0 tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v58.0.0/V58/CC0_TABLES.csv)
+
+Compare size-matched calibration, alternative RNA-seq statistics and selection on disjoint guide panels. Two extensions cover PSORT-R skin and ObePso-S adipose tissue separately. The extension was locked locally before primary scoring during a network outage.
+
 ## V57 · Does validation sample size change the winner?
 
 [Download workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v57.0.0/V57-downloads/Paired_RNAseq_V57.zip) · [Run and interpret](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v57.0.0/V57) · [Results](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v57.0.0/V57/expected) · [CC0 table list](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v57.0.0/V57/CC0_TABLES.csv) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v57.0.0/V57/RIGHTS.md)
