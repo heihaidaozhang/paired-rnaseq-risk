@@ -29,7 +29,8 @@ def specs(e):
 def args(t,a,design):
     n,x,labels,ix,o=data[t]
     r,z,_,jx,v=data[a]
-    si=np.array([i for i,g in enumerate(m.F['symbol']) if g in ix and g in jx and m.F['unique'][i]])
+    shared=data[e2 if t==e1 else e1][3] if design=='local6' else jx
+    si=np.array([i for i,g in enumerate(m.F['symbol']) if g in ix and g in jx and g in shared and m.F['unique'][i]])
     assert len(si)>=2571,len(si)
     symbols=m.F['symbol'][si]
     ti=np.array([ix[g] for g in symbols]);ai=np.array([jx[g] for g in symbols])
