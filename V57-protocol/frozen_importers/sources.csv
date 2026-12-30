@@ -1,0 +1,14 @@
+name,url,bytes,sha256
+I249027.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249027&targ=gsm&form=text&view=full,68814,c98760c23c837e4e0b69ee2a6701b097949bca1953d9ed1818f7831a4353b391
+S249027.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249027&targ=self&form=text&view=full,2869,9e05ca8557bc61d864e2c5ba061f208ed490271b29d3954a6abd83ed209d98c4
+GSE249027_Rawcounts.xlsx,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249027/suppl/GSE249027_Rawcounts.xlsx,9103386,5c450c31ab51846817632ffe4c67b0331c6c2eb17c236ebff8df1b181a994e28
+I213761.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213761&targ=gsm&form=text&view=full,157133,c0bb3f5c574cbbe277eac2c8c5d74c1a6867bc0e42a51a0f17b58d0e79e5239d
+S213761.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213761&targ=self&form=text&view=full,3820,f75cdd077ad0a7fe927bc8eac96d93aaf8c9bc4969928c446749dff9c63ec5a7
+GSE213761_raw_counts_GRCh38.p13_NCBI.tsv.gz,https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE213761&format=file&file=GSE213761_raw_counts_GRCh38.p13_NCBI.tsv.gz,2886274,35e51dd06c143289ce61a3c128bb91256cabb472b308505f2655836cd3690be9
+I147704.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147704&targ=gsm&form=text&view=full,172264,cbe6b739a138edf3bc00451c6cc23cca1f986703492dd8b8fb2aed40de204858
+S147704.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147704&targ=self&form=text&view=full,5329,8c6d458c47401853a0029c872d035ff931657292d68b5cf724debb554e3b5204
+GSE147704_raw_counts_GRCh38.p13_NCBI.tsv.gz,https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE147704&format=file&file=GSE147704_raw_counts_GRCh38.p13_NCBI.tsv.gz,2133721,758671a64b4a5646daa92e1d2370a175082c3e82276a46241dae287c206ecd6e
+I300278.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300278&targ=gsm&form=text&view=full,168277,cc1b8d24b26d314a07b836f35b564b1ec19ac16f0f72fa16ea7e4af25adc4a76
+S300278.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300278&targ=self&form=text&view=full,3913,fc0954f1c13fe9d83176cd7f79cc7c51665b75ab824a7c952233f8476c8710a1
+GSE300278_read_counts.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE300nnn/GSE300278/suppl/GSE300278_read_counts.csv.gz,8811303,961f02470ee6a15fdecfc2be1b5c11b3da733badf76ae4238f588ba0e7bfa22b
+Human.GRCh38.p13.annot.tsv.gz,https://ftp.ncbi.nlm.nih.gov/geo/rnaseq_counts/annot/Human.GRCh38.p13.annot.tsv.gz,4417321,a0b6ff49b0851334c709edbd52ae9c80ae998d66d9a30185de364ffb4a59efea
