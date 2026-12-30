@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V56 · Gene ranking, replication yield and validation size
+
+[Workflow ZIP](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v56.0.0/V56-downloads/Paired_RNAseq_V56.zip) · [Instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v56.0.0/V56) · [Summary](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/expected/summary.csv) · [Paired comparisons](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/expected/reversals.csv) · [Data terms](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/RIGHTS.md)
+
+Three additional psoriasis datasets test forecast transfer under different designs. The frozen interval left the reference forecasts unchanged. A subsequent comparison of each full outcome panel with two complementary halves showed that validation size can reverse model comparisons. The workflow distinguishes these analyses and includes count-conditional decisions, input provenance and an independent scoring implementation.
+
 ## V55 · External test of a frozen projection
 
 [Download the workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v55.0.0/V55-downloads/Paired_RNAseq_V55.zip) · [Run instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v55.0.0/V55) · [External scores](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/expected/summary.csv) · [Field definitions](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/DICTIONARY.md) · [Rights](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v55.0.0/V55/RIGHTS.md)

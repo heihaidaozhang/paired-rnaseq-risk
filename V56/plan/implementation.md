@@ -1,0 +1,1 @@
+Before any outcome fitting a prediction-only check found that the local6 code mapped genes within each series. The locked revision applies the shared map specified in the plan (4520 genes) to both local6 and remote. No predictions were selected on outcomes. GSE63980 uses its own 4546 mapped genes. Hashes in results are for the corrected run.

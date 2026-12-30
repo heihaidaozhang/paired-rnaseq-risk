@@ -1,0 +1,193 @@
+{
+  "rows": {
+    "halves": 1080,
+    "parts": 144,
+    "nested": 720,
+    "nested_summary": 30,
+    "reversals": 288
+  },
+  "studies": {
+    "66511": {
+      "auxiliary_series": "67785",
+      "observed_first_initial_other_full": [
+        2208,
+        2620,
+        3274
+      ],
+      "n_gene": 4520,
+      "draws": 24,
+      "reversal_counts": {
+        "Main": {
+          "pooled_halves_to_full": 7,
+          "initial_to_full": 7,
+          "other_to_full": 7,
+          "both_halves_separately_to_full": 7,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 1
+        },
+        "Projected": {
+          "pooled_halves_to_full": 16,
+          "initial_to_full": 15,
+          "other_to_full": 15,
+          "both_halves_separately_to_full": 13,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 0
+        },
+        "Ensemble": {
+          "pooled_halves_to_full": 17,
+          "initial_to_full": 16,
+          "other_to_full": 16,
+          "both_halves_separately_to_full": 15,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 0
+        },
+        "Stack": {
+          "pooled_halves_to_full": 0,
+          "initial_to_full": 0,
+          "other_to_full": 0,
+          "both_halves_separately_to_full": 0,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 0,
+          "first_both_individually": 0
+        }
+      }
+    },
+    "67785": {
+      "auxiliary_series": "66511",
+      "observed_first_initial_other_full": [
+        3227,
+        2015,
+        3615
+      ],
+      "n_gene": 4520,
+      "draws": 24,
+      "reversal_counts": {
+        "Main": {
+          "pooled_halves_to_full": 22,
+          "initial_to_full": 15,
+          "other_to_full": 15,
+          "both_halves_separately_to_full": 7,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 0
+        },
+        "Projected": {
+          "pooled_halves_to_full": 0,
+          "initial_to_full": 0,
+          "other_to_full": 0,
+          "both_halves_separately_to_full": 0,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 0,
+          "first_both_individually": 0
+        },
+        "Ensemble": {
+          "pooled_halves_to_full": 0,
+          "initial_to_full": 2,
+          "other_to_full": 3,
+          "both_halves_separately_to_full": 0,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 0,
+          "first_both_individually": 0
+        },
+        "Stack": {
+          "pooled_halves_to_full": 0,
+          "initial_to_full": 1,
+          "other_to_full": 1,
+          "both_halves_separately_to_full": 0,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 0,
+          "first_both_individually": 0
+        }
+      }
+    },
+    "63980": {
+      "auxiliary_series": "63980",
+      "observed_first_initial_other_full": [
+        3068,
+        2929,
+        3766
+      ],
+      "n_gene": 4546,
+      "draws": 24,
+      "reversal_counts": {
+        "Main": {
+          "pooled_halves_to_full": 22,
+          "initial_to_full": 20,
+          "other_to_full": 21,
+          "both_halves_separately_to_full": 19,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 1
+        },
+        "Projected": {
+          "pooled_halves_to_full": 22,
+          "initial_to_full": 19,
+          "other_to_full": 20,
+          "both_halves_separately_to_full": 15,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 1
+        },
+        "Ensemble": {
+          "pooled_halves_to_full": 18,
+          "initial_to_full": 15,
+          "other_to_full": 17,
+          "both_halves_separately_to_full": 14,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 1,
+          "first_both_individually": 1
+        },
+        "Stack": {
+          "pooled_halves_to_full": 3,
+          "initial_to_full": 1,
+          "other_to_full": 5,
+          "both_halves_separately_to_full": 1,
+          "opposite_direction_pooled": 0,
+          "first_pooled_reversal": 0,
+          "first_both_individually": 0
+        }
+      }
+    }
+  },
+  "max_identity_error": 6.696032617270475e-16,
+  "max_absolute_errors": {
+    "halves": {
+      "rate": 4.956035581926699e-13,
+      "forecast": 5.221378884812111e-13,
+      "mae": 5.81312775693732e-13,
+      "brier": 5.269396030627149e-13
+    },
+    "nested": {
+      "rate": 4.956035581926699e-13,
+      "mae": 5.81312775693732e-13,
+      "brier": 5.269396030627149e-13,
+      "meanpart": 4.98434626905464e-13,
+      "mean": 5.221378884812111e-13
+    },
+    "parts": {
+      "added": 0,
+      "removed": 0,
+      "change": 4.986566715103891e-13,
+      "rate_term": 4.854033841539263e-13,
+      "alignment": 4.9529824686089796e-14
+    },
+    "reversals": {
+      "db6": 7.706335569679368e-14,
+      "da6": 5.593997487451929e-13,
+      "db12": 6.607908664690854e-14,
+      "da12": 4.982958490273859e-13,
+      "reverse": 0
+    },
+    "nested_summary": {
+      "draw": 0,
+      "rate": 4.74953409934642e-13,
+      "mae": 4.674316489428065e-13,
+      "brier": 4.643507800494717e-13,
+      "meanpart": 4.557118571391072e-14,
+      "mean": 4.900524430695441e-13
+    }
+  }
+}

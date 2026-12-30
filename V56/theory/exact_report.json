@@ -1,0 +1,65 @@
+{
+  "envelopes": [
+    {
+      "genes": 1,
+      "pilots": 1,
+      "denominator": 2,
+      "forecast_pairs": 9,
+      "count_intervals_checked": 27,
+      "one_endpoint_checks": 54
+    },
+    {
+      "genes": 2,
+      "pilots": 1,
+      "denominator": 2,
+      "forecast_pairs": 81,
+      "count_intervals_checked": 486,
+      "one_endpoint_checks": 972
+    },
+    {
+      "genes": 3,
+      "pilots": 1,
+      "denominator": 2,
+      "forecast_pairs": 729,
+      "count_intervals_checked": 7290,
+      "one_endpoint_checks": 14580
+    },
+    {
+      "genes": 4,
+      "pilots": 1,
+      "denominator": 2,
+      "forecast_pairs": 6561,
+      "count_intervals_checked": 98415,
+      "one_endpoint_checks": 196830
+    },
+    {
+      "genes": 2,
+      "pilots": 2,
+      "denominator": 2,
+      "forecast_pairs": 6561,
+      "count_intervals_checked": 39366,
+      "one_endpoint_checks": 0
+    },
+    {
+      "genes": 3,
+      "pilots": 2,
+      "denominator": 1,
+      "forecast_pairs": 4096,
+      "count_intervals_checked": 40960,
+      "one_endpoint_checks": 0
+    }
+  ],
+  "projection": {
+    "panel_outcome_tests": 1944,
+    "off_slab": 810,
+    "pooled_optima_tests": 486
+  },
+  "frontier": {
+    "frontier_points": 9,
+    "frontier_grid_tests": 9801
+  },
+  "ranks": {
+    "binary_rankings": 8166,
+    "rank_groups": 1573
+  }
+}

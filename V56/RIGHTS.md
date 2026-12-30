@@ -1,0 +1,1 @@
+MIT covers only original project code. GEO data, NCBI annotations, dependencies and third-party publications remain subject to their respective terms. Download original datasets from the designated sources. The aggregate outputs are public for review. No additional CC0 dedication for these new tables is implied. Earlier grants of rights retain their scope.

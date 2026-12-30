@@ -1,0 +1,10 @@
+{
+  "decision_sha256": "ab33fac554670583f9e2f5eb2bf19ffd40ef8479740d934ac366f032c6aa7032",
+  "numpy_version": "1.24.3",
+  "gate_checks": 576,
+  "accepted": 255,
+  "projected_rows": 1632,
+  "outcome_comparator_pairs": 73440,
+  "max_projection_error": 3.552713678800501e-15,
+  "max_loss_curve_error": 7.105427357601002e-15
+}
