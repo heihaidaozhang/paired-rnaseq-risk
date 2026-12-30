@@ -1,5 +1,11 @@
 # Paired RNA-seq risk
 
+## V60 · Which gains survive a change of study?
+
+[Workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v60.0.0/V60-downloads/Paired_RNAseq_V60.zip) · [Analysis and limitations](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60.0.0/V60) · [Frozen plan](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60-plan/V60-protocol) · [Software](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v60.0.0/V60/toolkit)
+
+In four previously examined skin studies, VoomPlus reduced Brier error versus Main in all four but reduced absolute rate error in one. The separate untreated external test remains open. Two replays use old cohorts with new allocations.
+
 ## V59 · Does an extra patient panel improve model choice?
 
 [Complete study workflow](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v59.0.0/V59-downloads/Paired_RNAseq_V59.zip) · [PairGuide CLI](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v59.0.0/V59/toolkit) · [Results](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v59.0.0/V59/expected) · [CC0 tables](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v59.0.0/V59/CC0_TABLES.csv)

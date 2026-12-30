@@ -1,0 +1,17 @@
+{
+  "study": "197056",
+  "n": 37,
+  "seed": 777056,
+  "status": "historical technical replay",
+  "inputs": {
+    "197056.cfg": "904b6ab15bad9ca0120f29f35289025aea1413f7ed3224dc2eb483b76eafa440",
+    "197056.bin": "d43a24c946fe53ec9ec4fcd456a205adb2e50302821a69dc9a42f13e1a3d4e91",
+    "197056.npy": "fa76c449e7445d54685163e2d3c0170df496f28560e969610fadc8c91c26aa2c",
+    "exclude197056.txt": "1b4d616745a312541c980d862440a7728c8c6f4595bc629ae1513b0b2ac24cfb",
+    "frozen_source.npz": "bc1d6365a1bd577a7b7285015933cd87a42398dae67efda39e2b115de32d5bc3",
+    "parameters.csv": "86c9e902e89db73c8b0a65db2740aae831a2cb97de90cf00c47c47b9dfd61724",
+    "trial.py": "6cec230bc82dc9c136d8a5826f85206f2eeb4d2a0e99be1f540263c8c05c8a2f",
+    "Protocol.md": "14675b33cc41ab824447f05e73f37317e26f73777e9d359597277c6e4c619ce1"
+  },
+  "genes": 4372
+}

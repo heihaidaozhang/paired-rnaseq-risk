@@ -1,0 +1,10 @@
+study,endpoint,alt,ref,change_B,change_A
+268958,Effect,Main,Gene,0,0
+268958,Effect,MainCal,GeneCal,0,0
+268958,Effect,VoomPlus,Main,9,8
+268958,QL,Main,Gene,6,5
+268958,QL,MainCal,GeneCal,0,0
+268958,QL,VoomPlus,Main,4,9
+268958,Voom,Main,Gene,6,5
+268958,Voom,MainCal,GeneCal,1,0
+268958,Voom,VoomPlus,Main,4,8

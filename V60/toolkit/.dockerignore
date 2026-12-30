@@ -1,0 +1,12 @@
+*
+!pairguide/
+!pairguide/**
+!example/
+!example/**
+!tests/
+!tests/**
+!requirements.txt
+!README.md
+!LICENSE
+**/__pycache__/
+
