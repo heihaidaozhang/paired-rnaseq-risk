@@ -6,6 +6,8 @@
 
 One of two psoriasis studies showed the planned reversal. Four additional study targets test transfer. The workflow compares the same probabilities across nested panels and computes exact bounds from counts and overlaps. CC0 1.0 now applies to the identified V54–V57 team-owned summaries. Original code remains MIT licensed.
 
+[Post hoc diagnosis sensitivity and cumulative CC0 manifest](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v57-diagnosis/V57-diagnosis) · This analysis changes only the diagnosis offset and remains separate from the locked experiment.
+
 ## V56 · Gene ranking, replication yield and validation size
 
 [Workflow ZIP](https://raw.githubusercontent.com/heihaidaozhang/paired-rnaseq-risk/v56.0.0/V56-downloads/Paired_RNAseq_V56.zip) · [Instructions](https://github.com/heihaidaozhang/paired-rnaseq-risk/tree/v56.0.0/V56) · [Summary](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/expected/summary.csv) · [Paired comparisons](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/expected/reversals.csv) · [Data terms](https://github.com/heihaidaozhang/paired-rnaseq-risk/blob/v56.0.0/V56/RIGHTS.md)
